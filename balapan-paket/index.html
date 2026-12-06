@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Balapan Paket Pixel</title>
+    <style>
+      :root{
+        --bg:#eef4e6;
+        --panel:#ffffff;
+        --panel-2:#f6f1de;
+        --ink:#1d2a1a;
+        --muted:#5a6b52;
+        --line:#d8dfc9;
+        --accent:#2f9e44;
+        --accent-dark:#227336;
+        --gold:#e8a013;
+        --gold-soft:#fdf0d3;
+        --red:#d64545;
+        --blue:#2b6cb0;
+        --shadow:0 10px 28px rgba(29,42,26,.14);
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#131a12;
+          --panel:#1e291d;
+          --panel-2:#26331f;
+          --ink:#eef4e6;
+          --muted:#a9bfa0;
+          --line:#35452f;
+          --accent:#4cc463;
+          --accent-dark:#37a34c;
+          --gold:#f2b63d;
+          --gold-soft:#3a2f14;
+          --red:#ff7a7a;
+          --blue:#7db3e8;
+          --shadow:0 10px 28px rgba(0,0,0,.45);
+        }
+      }
+      *{box-sizing:border-box}
+      html,body{margin:0;padding:0}
+      body{
+        background:var(--bg);
+        color:var(--ink);
+        font-family:ui-rounded,"Trebuchet MS","Segoe UI",system-ui,-apple-system,sans-serif;
+        -webkit-font-smoothing:antialiased;
+      }
+      .wrap{max-width:520px;margin:0 auto;padding:18px 16px 40px}
+      h1{
+        font-size:clamp(26px,6.4vw,36px);
+        line-height:1.08;margin:4px 0 6px;font-weight:900;letter-spacing:-.02em;
+      }
+      h1 .hl{color:var(--accent-dark)}
+      @media (prefers-color-scheme: dark){ h1 .hl{color:var(--accent)} }
+      .sub{color:var(--muted);font-size:15px;line-height:1.55;margin:0 0 16px}
+      .sub b{color:var(--ink)}
+
+      .stage-card{
+        background:var(--panel);border:1px solid var(--line);border-radius:18px;
+        padding:12px;box-shadow:var(--shadow);
+      }
+      .stage-top{
+        display:flex;justify-content:space-between;align-items:center;gap:8px;
+        padding:2px 4px 10px;flex-wrap:wrap;
+      }
+      .badge{
+        font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+        background:var(--panel-2);border:1px solid var(--line);color:var(--muted);
+        padding:6px 10px;border-radius:999px;
+      }
+      .timer{
+        font-variant-numeric:tabular-nums;font-weight:900;font-size:20px;
+        background:var(--ink);color:var(--bg);padding:6px 14px;border-radius:10px;min-width:104px;text-align:center;
+      }
+      .timer small{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;opacity:.75;text-transform:uppercase}
+      canvas#game{
+        display:block;width:100%;height:auto;aspect-ratio:3/4;
+        border-radius:12px;image-rendering:pixelated;image-rendering:crisp-edges;
+        background:#79b5d9;
+      }
+      .verdict{
+        min-height:56px;margin-top:12px;border-radius:12px;padding:12px 14px;
+        background:var(--panel-2);border:1px dashed var(--line);
+        display:flex;align-items:center;gap:10px;
+      }
+      .verdict .emoji{font-size:26px;line-height:1;flex:none}
+      .verdict p{margin:0;font-size:15px;line-height:1.45}
+      .verdict p b{font-size:16px}
+      .verdict.win{border-style:solid;border-color:var(--accent);background:var(--gold-soft)}
+      .verdict.lose{border-style:solid;border-color:var(--red)}
+
+      .label{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:20px 0 8px}
+      .pick-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+      button{
+        font:inherit;cursor:pointer;border-radius:14px;border:2px solid var(--line);
+        background:var(--panel);color:var(--ink);min-height:52px;padding:10px 8px;
+        font-weight:800;font-size:15px;line-height:1.25;transition:transform .08s ease,border-color .15s,background .15s;
+      }
+      button:active{transform:scale(.97)}
+      button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+      .pick small{display:block;font-weight:600;font-size:12px;color:var(--muted);margin-top:2px}
+      .pick[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-soft);box-shadow:inset 0 0 0 1px var(--gold)}
+      .pick.blue[aria-pressed="true"]{border-color:var(--blue)}
+      .actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:10px}
+      #dropBtn{
+        background:var(--accent);border-color:var(--accent-dark);color:#fff;font-size:18px;min-height:60px;
+      }
+      #dropBtn:disabled{opacity:.45;cursor:not-allowed}
+      #slowBtn{min-width:118px}
+      #slowBtn[aria-pressed="true"]{border-color:var(--accent);background:var(--gold-soft)}
+      .score-row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+      .score{
+        flex:1;min-width:100px;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+        padding:10px 12px;text-align:center;
+      }
+      .score b{display:block;font-size:22px;line-height:1}
+      .score span{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+
+      section.card{
+        background:var(--panel);border:1px solid var(--line);border-radius:18px;
+        padding:18px;margin-top:16px;box-shadow:var(--shadow);
+      }
+      section.card h2{margin:0 0 8px;font-size:19px;line-height:1.25}
+      section.card p, section.card li{font-size:14.5px;line-height:1.65;color:var(--ink)}
+      section.card p{margin:0 0 10px}
+      section.card p:last-child{margin-bottom:0}
+      .formula{
+        font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-weight:700;
+        background:var(--panel-2);border:1px solid var(--line);border-radius:10px;
+        padding:12px 14px;text-align:center;font-size:16px;margin:10px 0;
+      }
+      ul{margin:6px 0 0;padding-left:20px}
+      li{margin-bottom:6px}
+      .muted{color:var(--muted)}
+      .steps{display:grid;gap:10px;margin-top:4px}
+      .step{display:flex;gap:12px;align-items:flex-start}
+      .step .n{
+        flex:none;width:30px;height:30px;border-radius:9px;background:var(--accent);color:#fff;
+        font-weight:900;display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px;
+      }
+      .step p{margin:0}
+      footer{margin-top:18px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.6;padding:0 8px}
+      @media (max-width:380px){
+        .pick-row{grid-template-columns:1fr}
+        .actions{grid-template-columns:1fr}
+        #slowBtn{width:100%}
+      }
+      @media (prefers-reduced-motion: reduce){
+        button{transition:none}
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Paket 1 kg vs 5 kg.<br /><span class="hl">Kamu jagoin siapa?</span></h1>
+      <p class="sub">Dua paket dijatuhkan bareng dari ketinggian <b>20 meter</b>. Tebak dulu siapa yang sampai tanah duluan — baru jatuhkan. Kedengarannya gampang, hasilnya sering bikin kaget.</p>
+
+      <div class="stage-card">
+        <div class="stage-top">
+          <span class="badge">Simulasi • Tanpa hambatan udara</span>
+          <div class="timer"><small>Waktu jatuh</small><span id="timer">0,00</span> dtk</div>
+        </div>
+
+        <canvas id="game" width="240" height="320" aria-label="Arena pixel art: paket 1 kilogram dan paket 5 kilogram di atas menara, siap dijatuhkan ke tanah"></canvas>
+
+        <div class="verdict" id="verdict" role="status" aria-live="polite">
+          <span class="emoji" id="verdictEmoji">🎯</span>
+          <p id="verdictText"><b>Langkah 1:</b> pilih jagoanmu di bawah. <b>Langkah 2:</b> tekan JATUHKAN!</p>
+        </div>
+
+        <p class="label" id="pickLabel">1 — Tebakanmu: siapa sampai duluan?</p>
+        <div class="pick-row" role="group" aria-labelledby="pickLabel">
+          <button type="button" class="pick" data-pick="light" aria-pressed="false">📦 1 kg<small>yang ringan duluan</small></button>
+          <button type="button" class="pick" data-pick="tie" aria-pressed="false">🤝 Bersamaan<small>seri, bareng sampai</small></button>
+          <button type="button" class="pick blue" data-pick="heavy" aria-pressed="false">🧱 5 kg<small>yang berat duluan</small></button>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="dropBtn" disabled>2 — JATUHKAN! ⬇️</button>
+          <button type="button" id="slowBtn" aria-pressed="false">🐢 Gerak lambat: mati</button>
+        </div>
+
+        <div class="score-row" aria-label="Skor sesi ini">
+          <div class="score"><b id="scoreRight">0</b><span>Tebakan benar</span></div>
+          <div class="score"><b id="scoreRounds">0</b><span>Ronde dimainkan</span></div>
+          <div class="score"><b id="scoreStreak">0</b><span>Beruntun</span></div>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>Kenapa hasilnya seri? 🤔</h2>
+        <p>Di simulasi ini <b>tidak ada hambatan udara</b>. Gravitasi menarik semua benda dengan percepatan yang sama — <b>9,81 m/dtk²</b> — tidak peduli massanya 1 kg atau 5 kg. Jadi jarak jatuh keduanya selalu sama di setiap detik:</p>
+        <div class="formula">jarak jatuh = ½ × 9,81 × t²</div>
+        <p>Dari 20 meter, waktu sampainya: t = √(2 × 20 ÷ 9,81) ≈ <b>2,02 detik</b> — untuk <b>kedua</b> paket. Yang berat memang ditarik gaya lebih besar, tapi juga lebih susah digerakkan (inersianya lebih besar). Dua efek itu saling meniadakan pas.</p>
+        <p class="muted">Di dunia nyata ada udara, jadi benda ringan dan berbulu seperti bulu ayam bisa melayang lebih lama. Makanya percobaan paling bersihnya dilakukan tanpa udara — lihat buktinya di bawah.</p>
+      </section>
+
+      <section class="card">
+        <h2>Bukti nyatanya 📚</h2>
+        <ul>
+          <li><b>Galileo (1638)</b> — pertama merumuskan bahwa benda jatuh bersamaan tanpa hambatan udara, lewat eksperimen bidang miring dan penalaran.</li>
+          <li><b>Newton (1687)</b> — menjelaskan alasannya lewat hukum gravitasi dan hukum gerak: percepatan jatuh tidak bergantung pada massa benda.</li>
+          <li><b>Apollo 15 (2 Agustus 1971)</b> — astronaut David Scott menjatuhkan palu dan bulu elang bersamaan di Bulan yang nyaris tanpa udara. Keduanya menyentuh tanah Bulan di saat yang sama.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Mau direkam jadi video? 🎬</h2>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><p><b>Hook 0–1,5 detik:</b> mulai rekaman dari layar ini — pertanyaan “Kamu jagoin siapa?” sudah tampil besar di atas arena.</p></div>
+          <div class="step"><span class="n">2</span><p><b>Bangun ketegangan:</b> pilih jagoan yang “kelihatan pasti menang” (5 kg), tahan sebentar, baru tekan JATUHKAN. Aktifkan <b>gerak lambat</b> kalau mau jatuhnya terasa dramatis.</p></div>
+          <div class="step"><span class="n">3</span><p><b>Reveal di akhir:</b> keduanya mendarat bersamaan dan tulisan “SERI!” muncul — itu momen yang bikin penonton komentar. Tutup dengan rumus ½ × 9,81 × t² dari kartu penjelasan di atas.</p></div>
+        </div>
+      </section>
+
+      <footer>
+        Prototipe game sains — satu mekanik, satu pertanyaan: apakah orang mau menebak sebelum paketnya jatuh, dan paham kenapa hasilnya seri?<br />
+        Fisika: g = 9,81 m/dtk² • ketinggian 20 m • tanpa hambatan udara.
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+
+        // ---------- Setup canvas pixel art ----------
+        // Resolusi internal kecil (240x320) lalu di-scale CSS = pixel art asli, ringan.
+        var canvas = document.getElementById("game");
+        var ctx = canvas.getContext("2d");
+        ctx.imageSmoothingEnabled = false;
+
+        var W = 240, H = 320;
+        var GROUND_Y = 288;          // permukaan tanah (pixel internal)
+        var DROP_TOP = 44;           // posisi awal paket (atas menara)
+        var METERS = 20;             // ketinggian jatuh dalam meter
+        var G = 9.81;
+        var PX_PER_M = (GROUND_Y - DROP_TOP) / METERS; // skala meter -> pixel
+
+        // Palet terkunci (disiplin create-game-assets: palet kecil, konsisten)
+        var C = {
+          sky: "#79b5d9", sky2: "#9ccbe8",
+          cloud: "#ffffff",
+          tower: "#8a6d4f", towerDark: "#6e563d",
+          grass: "#4caf50", grassDark: "#3d9142", dirt: "#7a5230", dirtDark: "#654325",
+          boxLight: "#e8a013", boxLightDark: "#c07f0a", tape: "#fdf0d3",
+          boxHeavy: "#2b6cb0", boxHeavyDark: "#1f4e79",
+          ink: "#1d2a1a", white: "#ffffff", red: "#d64545", gold: "#ffd23f"
+        };
+
+        // ---------- State ----------
+        var state = "idle"; // idle | falling | landed
+        var pick = null;    // 'light' | 'tie' | 'heavy'
+        var slow = false;
+        var tFall = 0;      // detik fisika yang sudah berlalu
+        var particles = [];
+        var shake = 0;
+        var landFlash = 0;
+        var lastTs = null;
+        var score = { right: 0, rounds: 0, streak: 0 };
+
+        var timerEl = document.getElementById("timer");
+        var verdictEl = document.getElementById("verdict");
+        var verdictText = document.getElementById("verdictText");
+        var verdictEmoji = document.getElementById("verdictEmoji");
+        var dropBtn = document.getElementById("dropBtn");
+        var slowBtn = document.getElementById("slowBtn");
+        var pickBtns = Array.prototype.slice.call(document.querySelectorAll(".pick"));
+
+        // ---------- Audio mungil (WebAudio, dibuat saat tap pertama) ----------
+        var audioCtx = null;
+        function beep(freq, dur, type, vol, when) {
+          try {
+            if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            if (audioCtx.state === "suspended") audioCtx.resume();
+            var t0 = audioCtx.currentTime + (when || 0);
+            var osc = audioCtx.createOscillator();
+            var gain = audioCtx.createGain();
+            osc.type = type || "square";
+            osc.frequency.setValueAtTime(freq, t0);
+            gain.gain.setValueAtTime(vol || 0.06, t0);
+            gain.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(t0); osc.stop(t0 + dur);
+          } catch (e) { /* audio opsional */ }
+        }
+
+        // ---------- Gambar pixel art ----------
+        function px(x, y, w, h, color) { ctx.fillStyle = color; ctx.fillRect(x | 0, y | 0, w, h); }
+
+        function drawCloud(x, y, s) {
+          px(x, y, 22 * s, 6 * s, C.cloud);
+          px(x + 4 * s, y - 4 * s, 12 * s, 4 * s, C.cloud);
+          px(x + 2 * s, y + 6 * s, 18 * s, 3 * s, C.cloud);
+        }
+
+        function drawTower() {
+          // Tiang + platform tepat di bawah dasar kedua paket (keduanya mulai di ketinggian sama: dasar di y=44)
+          px(28, 49, 6, GROUND_Y - 49, C.towerDark);
+          px(190, 49, 6, GROUND_Y - 49, C.towerDark);
+          px(10, 44, 66, 5, C.tower);
+          px(164, 44, 66, 5, C.tower);
+          // Palang penanda jarak tiap 5 meter
+          ctx.fillStyle = "rgba(255,255,255,.85)";
+          ctx.font = "bold 7px monospace";
+          ctx.textAlign = "left";
+          for (var m = 5; m < 20; m += 5) {
+            var y = GROUND_Y - m * PX_PER_M;
+            px(112, y, 16, 1, "rgba(255,255,255,.55)");
+            ctx.fillText(m + "m", 130, y + 2);
+          }
+        }
+
+        function drawGround() {
+          px(0, GROUND_Y, W, H - GROUND_Y, C.dirt);
+          px(0, GROUND_Y, W, 6, C.grass);
+          px(0, GROUND_Y + 6, W, 2, C.grassDark);
+          // tekstur tanah pixel acak tapi tetap (seed sederhana dari posisi)
+          for (var x = 4; x < W; x += 14) {
+            px(x, GROUND_Y + 14 + ((x * 7) % 10), 4, 2, C.dirtDark);
+          }
+          // garis finis di bawah tiap paket
+          px(16, GROUND_Y - 2, 54, 2, C.white);
+          px(170, GROUND_Y - 2, 54, 2, C.white);
+        }
+
+        function drawBox(cx, topY, size, body, dark, label, landed) {
+          var x = cx - size / 2;
+          px(x, topY, size, size, body);
+          px(x, topY + size - 4, size, 4, dark);            // bayangan bawah
+          px(x + size / 2 - 2, topY, 4, size, C.tape);      // lakban tengah
+          px(x, topY + 5, size, 3, dark);                   // garis tutup atas
+          // label massa: pelat gelap penuh di bawah tengah kotak, digambar SETELAH lakban
+          // supaya teks tidak tertutup pita dan selalu terbaca utuh ("1kg" / "5kg")
+          var plateH = size > 30 ? 14 : 11;
+          var plateY = topY + size - plateH - 5;
+          px(x + 2, plateY, size - 4, plateH, dark);
+          ctx.fillStyle = C.white;
+          ctx.font = "bold " + (size > 30 ? 10 : 8) + "px monospace";
+          ctx.textAlign = "center";
+          ctx.fillText(label, cx, plateY + plateH - 3);
+          if (landed) { px(x - 3, topY + size - 2, size + 6, 2, "rgba(0,0,0,.18)"); }
+        }
+
+        function drawParticles(dt) {
+          for (var i = particles.length - 1; i >= 0; i--) {
+            var p = particles[i];
+            p.x += p.vx * dt * 60; p.y += p.vy * dt * 60; p.vy += 0.12 * dt * 60; p.life -= dt;
+            if (p.life <= 0) { particles.splice(i, 1); continue; }
+            px(p.x, p.y, 3, 3, p.color);
+          }
+        }
+
+        function burst(cx) {
+          var colors = [C.grass, C.dirt, C.gold, C.white];
+          for (var i = 0; i < 16; i++) {
+            particles.push({
+              x: cx + (Math.random() * 30 - 15), y: GROUND_Y - 4,
+              vx: (Math.random() - 0.5) * 1.6, vy: -(Math.random() * 2 + 0.6),
+              life: 0.5 + Math.random() * 0.4, color: colors[i % colors.length]
+            });
+          }
+        }
+
+        function draw() {
+          ctx.save();
+          if (shake > 0) ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+
+          // langit
+          px(0, 0, W, H, C.sky);
+          px(0, 120, W, GROUND_Y - 120, C.sky2);
+          drawCloud(18, 20, 1); drawCloud(150, 12, 1); drawCloud(196, 34, 0.7);
+          // matahari pixel
+          px(216, 8, 14, 14, C.gold); px(214, 10, 18, 10, C.gold);
+
+          drawTower();
+          drawGround();
+
+          // posisi jatuh dari fisika asli: s = 1/2 g t^2
+          // top dihitung mundur dari tanah: saat fallen = METERS, dasar kotak pas menyentuh GROUND_Y
+          var fallen = 0.5 * G * tFall * tFall; // meter
+          if (fallen > METERS) fallen = METERS;
+          var remainingPx = (METERS - fallen) * PX_PER_M;
+          var landed = state === "landed";
+
+          // goyangan kecil saat idle biar terasa hidup
+          var bob = state === "idle" ? Math.round(Math.sin(Date.now() / 500) * 1) : 0;
+
+          drawBox(43, GROUND_Y - 30 - remainingPx + bob, 30, C.boxLight, C.boxLightDark, "1kg", landed);
+          drawBox(197, GROUND_Y - 38 - remainingPx + bob, 38, C.boxHeavy, C.boxHeavyDark, "5kg", landed);
+
+          drawParticles(0.016);
+
+          // kilat + tulisan SERI saat mendarat
+          if (landFlash > 0) {
+            ctx.fillStyle = "rgba(255,210,63," + (landFlash * 0.35) + ")";
+            ctx.fillRect(0, 0, W, H);
+          }
+          if (landed) {
+            ctx.fillStyle = C.ink;
+            ctx.font = "bold 26px monospace";
+            ctx.textAlign = "center";
+            ctx.fillText("SERI!", W / 2 + 2, 132 + 2);
+            ctx.fillStyle = C.gold;
+            ctx.fillText("SERI!", W / 2, 132);
+            ctx.fillStyle = C.white;
+            ctx.font = "bold 9px monospace";
+            ctx.fillText("BARANG SAMPAI BARENG", W / 2, 146);
+          }
+          ctx.restore();
+        }
+
+        // ---------- Loop animasi ----------
+        var T_TOTAL = Math.sqrt(2 * METERS / G); // ≈ 2,02 detik
+        function loop(ts) {
+          if (lastTs === null) lastTs = ts;
+          var dt = Math.min((ts - lastTs) / 1000, 0.05);
+          lastTs = ts;
+
+          if (state === "falling") {
+            tFall += dt * (slow ? 0.35 : 1);
+            if (tFall > T_TOTAL) tFall = T_TOTAL;
+            timerEl.textContent = tFall.toFixed(2).replace(".", ",");
+            if (tFall >= T_TOTAL) {
+              state = "landed";
+              shake = 5; landFlash = 1;
+              burst(43); burst(197);
+              beep(140, 0.18, "square", 0.08);
+              beep(520, 0.25, "square", 0.06, 0.05);
+              setTimeout(function () { beep(780, 0.3, "square", 0.06); }, 120);
+              finishRound();
+            }
+          }
+          if (shake > 0) shake = Math.max(0, shake - dt * 14);
+          if (landFlash > 0) landFlash = Math.max(0, landFlash - dt * 1.6);
+
+          draw();
+          requestAnimationFrame(loop);
+        }
+        requestAnimationFrame(loop);
+
+        // ---------- Logika permainan ----------
+        function setVerdict(html, emoji, cls) {
+          verdictText.innerHTML = html;
+          verdictEmoji.textContent = emoji;
+          verdictEl.className = "verdict" + (cls ? " " + cls : "");
+        }
+
+        function finishRound() {
+          score.rounds++;
+          var correct = pick === "tie";
+          if (correct) { score.right++; score.streak++; } else { score.streak = 0; }
+          document.getElementById("scoreRight").textContent = score.right;
+          document.getElementById("scoreRounds").textContent = score.rounds;
+          document.getElementById("scoreStreak").textContent = score.streak;
+
+          if (correct) {
+            setVerdict("<b>Nah, benar — SERI! 🎉</b> Kamu sudah paham triknya: tanpa hambatan udara, massa tidak menentukan kecepatan jatuh. Kedua paket sampai di <b>2,02 detik</b>, persis bareng.", "🏆", "win");
+          } else if (pick === "heavy") {
+            setVerdict("<b>Loh, malah SERI!</b> Naluri kita bilang yang 5 kg pasti duluan — tapi ternyata <b>bareng</b>. Gravitasi mempercepat semua benda sama rata: 9,81 m/dtk². Coba lagi, kali ini jagoin “Bersamaan”.", "😲", "lose");
+          } else {
+            setVerdict("<b>Loh, malah SERI!</b> Yang ringan tidak menang juga — tanpa hambatan udara, 1 kg dan 5 kg jatuh dengan percepatan yang sama persis dan sampai di <b>2,02 detik</b>. Coba lagi, jagoin “Bersamaan”.", "😲", "lose");
+          }
+          dropBtn.textContent = "↻ MAIN LAGI";
+          dropBtn.disabled = false;
+        }
+
+        function resetRound() {
+          state = "idle"; tFall = 0; particles = [];
+          timerEl.textContent = "0,00";
+          dropBtn.textContent = "2 — JATUHKAN! ⬇️";
+          dropBtn.disabled = !pick;
+          if (pick) {
+            setVerdict("<b>Jagoanmu terkunci.</b> Siap? Tekan JATUHKAN dan perhatikan — jangan berkedip, cuma 2,02 detik!", "👀", "");
+          }
+        }
+
+        pickBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (state === "falling") return;
+            pick = btn.getAttribute("data-pick");
+            pickBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+            beep(660, 0.07, "square", 0.04);
+            if (state === "landed") resetRound();
+            dropBtn.disabled = false;
+            setVerdict("<b>Jagoanmu terkunci.</b> Siap? Tekan JATUHKAN dan perhatikan — jangan berkedip, cuma 2,02 detik!", "👀", "");
+          });
+        });
+
+        dropBtn.addEventListener("click", function () {
+          if (state === "landed") { resetRound(); return; }
+          if (state !== "idle" || !pick) return;
+          state = "falling"; tFall = 0;
+          dropBtn.disabled = true;
+          dropBtn.textContent = "💨 SEDANG JATUH…";
+          setVerdict("<b>Jatuh!</b> Perhatikan baik-baik… siapa yang duluan menyentuh garis putih?", "⬇️", "");
+          beep(330, 0.1, "square", 0.05);
+        });
+
+        slowBtn.addEventListener("click", function () {
+          slow = !slow;
+          slowBtn.setAttribute("aria-pressed", slow ? "true" : "false");
+          slowBtn.textContent = slow ? "🐢 Gerak lambat: nyala" : "🐢 Gerak lambat: mati";
+        });
+      })();
+    </script>
+  </body>
+</html>
