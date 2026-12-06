@@ -142,6 +142,42 @@
       }
       .step p{margin:0}
       footer{margin-top:18px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.6;padding:0 8px}
+
+      /* ---------- Tombol ganti tampilan (mobile <-> web) ---------- */
+      .view-row{display:flex;justify-content:flex-end;margin-bottom:10px}
+      .view-toggle{
+        min-height:40px;padding:8px 16px;font-size:13.5px;border-radius:999px;
+        background:var(--panel);box-shadow:var(--shadow);
+      }
+      .view-toggle[aria-pressed="true"]{border-color:var(--accent);background:var(--gold-soft)}
+
+      /* ---------- Versi Web (landscape) — HANYA aktif saat body.web DAN layar >= 900px.
+         Di bawah 900px tidak ada satu baris pun di blok ini yang berlaku,
+         jadi tampilan mobile tetap persis seperti sebelumnya. ---------- */
+      @media (min-width:900px){
+        body.web .wrap{
+          max-width:1120px;
+          display:grid;
+          grid-template-columns:minmax(0,460px) minmax(0,1fr);
+          column-gap:20px;
+          align-items:start;
+        }
+        body.web .view-row,
+        body.web h1,
+        body.web .sub,
+        body.web .stage-card,
+        body.web footer{grid-column:1 / -1}
+        body.web section.card{grid-column:2}
+        body.web .stage-card{
+          display:grid;
+          grid-template-columns:minmax(0,460px) minmax(0,1fr);
+          gap:16px;
+          align-items:start;
+        }
+        body.web .arena{position:sticky;top:14px}
+        body.web .arena canvas#game{width:min(100%,58.5vh);margin:0 auto}
+        body.web .side .verdict{margin-top:0}
+      }
       @media (max-width:380px){
         .pick-row{grid-template-columns:1fr}
         .actions{grid-template-columns:1fr}
@@ -154,17 +190,23 @@
   </head>
   <body>
     <main class="wrap">
+      <div class="view-row">
+        <button type="button" class="view-toggle" id="viewToggle" aria-pressed="false">🖥️ Versi Web</button>
+      </div>
       <h1>Paket 1 kg vs 5 kg.<br /><span class="hl">Kamu jagoin siapa?</span></h1>
       <p class="sub">Dua paket dijatuhkan bareng dari ketinggian <b>20 meter</b>. Tebak dulu siapa yang sampai tanah duluan — baru jatuhkan. Kedengarannya gampang, hasilnya sering bikin kaget.</p>
 
       <div class="stage-card">
+       <div class="arena">
         <div class="stage-top">
           <span class="badge">Simulasi • Tanpa hambatan udara</span>
           <div class="timer"><small>Waktu jatuh</small><span id="timer">0,00</span> dtk</div>
         </div>
 
         <canvas id="game" width="240" height="320" aria-label="Arena pixel art: paket 1 kilogram dan paket 5 kilogram di atas menara, siap dijatuhkan ke tanah"></canvas>
+       </div>
 
+       <div class="side">
         <div class="verdict" id="verdict" role="status" aria-live="polite">
           <span class="emoji" id="verdictEmoji">🎯</span>
           <p id="verdictText"><b>Langkah 1:</b> pilih jagoanmu di bawah. <b>Langkah 2:</b> tekan JATUHKAN!</p>
@@ -187,6 +229,7 @@
           <div class="score"><b id="scoreRounds">0</b><span>Ronde dimainkan</span></div>
           <div class="score"><b id="scoreStreak">0</b><span>Beruntun</span></div>
         </div>
+       </div>
       </div>
 
       <section class="card">
@@ -502,6 +545,51 @@
           slow = !slow;
           slowBtn.setAttribute("aria-pressed", slow ? "true" : "false");
           slowBtn.textContent = slow ? "🐢 Gerak lambat: nyala" : "🐢 Gerak lambat: mati";
+        });
+
+        // ---------- Ganti tampilan: mobile (default) <-> web landscape ----------
+        // Pilihan disimpan di localStorage dan dibaca lagi saat halaman dimuat,
+        // jadi mode terakhir tetap aktif saat kembali. Tata letak web sendiri
+        // hanya diterapkan CSS pada layar >= 900px, jadi di HP tidak berubah.
+        var VIEW_KEY = "balapanPaketView";
+        var webMode = false;
+        var viewToggle = document.getElementById("viewToggle");
+        function applyViewMode() {
+          document.body.classList.toggle("web", webMode);
+          viewToggle.setAttribute("aria-pressed", webMode ? "true" : "false");
+          viewToggle.textContent = webMode ? "📱 Versi Mobile" : "🖥️ Versi Web";
+        }
+        function loadViewMode() {
+          try {
+            return window.localStorage.getItem(VIEW_KEY) === "web";
+          } catch (e) { return false; }
+        }
+        function saveViewMode() {
+          try {
+            window.localStorage.setItem(VIEW_KEY, webMode ? "web" : "mobile");
+          } catch (e) { /* penyimpanan tidak tersedia — mode tetap berlaku sesi ini */ }
+        }
+        webMode = loadViewMode();
+        applyViewMode();
+        viewToggle.addEventListener("click", function () {
+          webMode = !webMode;
+          applyViewMode();
+          saveViewMode();
+          beep(webMode ? 740 : 520, 0.06, "square", 0.03);
+        });
+
+        // Pintasan keyboard (hanya saat mode web aktif): 1/2/3 = tebakan, Spasi = JATUHKAN
+        document.addEventListener("keydown", function (e) {
+          if (!webMode) return;
+          if (e.key === "1" || e.key === "2" || e.key === "3") {
+            var idx = Number(e.key) - 1;
+            if (pickBtns[idx] && state !== "falling") pickBtns[idx].click();
+          } else if (e.key === " ") {
+            var tag = (document.activeElement && document.activeElement.tagName) || "";
+            if (tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA") return; // biar klik bawaan tombol tetap jalan
+            e.preventDefault();
+            if (!dropBtn.disabled) dropBtn.click();
+          }
         });
       })();
     </script>
