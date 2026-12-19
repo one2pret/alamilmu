@@ -1,10 +1,10 @@
 # Storyboard — Alam & Ilmu: "Diregangkan Seperti Spageti" (Black Hole & Tubuh Kita)
 
-Status: brief disetujui pemilik 19 Des 2026. Gaya: **Bumi Bercerita** (pilihan terakhir pemilik; tekniknya diadopsi, visual/narasi/musik @bumibercerita.idn TIDAK diambil). Narasi sudah direkam (suara **Brave**, 51,18 detik); storyboard ini mengikuti timing narasi di `NASKAH.md`. Kalimat adegan 4 menunggu rekam ulang, jadi timing adegan 4–6 dan total durasi masih sementara. Status produksi: uji render.
+Status: brief disetujui pemilik 19 Des 2026. Gaya: **Bumi Bercerita** (pilihan terakhir pemilik; tekniknya diadopsi, visual/narasi/musik @bumibercerita.idn TIDAK diambil). Narasi sudah direkam (suara **Brave**, 51,46 detik; adegan 4 direkam ulang 19 Des 2026); storyboard ini mengikuti timing narasi di `NASKAH.md`. Status produksi: uji render.
 
 Satu ide: yang membunuhmu di lubang hitam bukan gravitasinya, tapi perbedaan gravitasi antara kakimu dan kepalamu — dan lubang hitam yang lebih besar justru lebih lembut di pintunya.
 
-Format: 9:16 (1080×1920, 30fps), total 51,18 detik pada rekaman lama (durasi mengikuti narasi terukur; diukur ulang setelah rekam ulang adegan 4), 6 adegan. Shot panjang dengan push-in pelan, bukan potongan cepat. Subtitle karaoke (kata yang sudah terucap berubah warna). Label simulasi di layar. Sumber di layar: NASA; EHT/GRAVITY untuk massa Sagittarius A*.
+Format: 9:16 (1080×1920, 30fps), total 51,46 detik (durasi mengikuti narasi terukur), 6 adegan. Shot panjang dengan push-in pelan, bukan potongan cepat. Subtitle karaoke (kata yang sudah terucap berubah warna). Label simulasi di layar. Sumber di layar: NASA; EHT/GRAVITY untuk massa Sagittarius A*.
 
 ---
 
@@ -23,19 +23,19 @@ Format: 9:16 (1080×1920, 30fps), total 51,18 detik pada rekaman lama (durasi me
 - **Teks layar:** label "GAYA PASANG SURUT".
 - **Narasi:** "Penyebabnya gaya yang sama yang membuat laut pasang surut. Tarikan Bulan lebih kuat di sisi Bumi yang dekat. Di lubang hitam, bedanya ekstrem."
 
-## Adegan 4 — Lubang hitam kecil (20,72–30,12 dtk)
+## Adegan 4 — Lubang hitam kecil (20,72–30,40 dtk)
 - **Visual:** lubang hitam kecil dengan cincin akresi, berlabel "10× MATAHARI"; garis jarak dari siluet ke lubang hitam; siluet meregang dan terurai jadi aliran partikel jauh sebelum menyentuh pintu.
 - **Teks layar:** label angka muncul saat diucapkan: "JARI-JARI PINTU ±30 KM", lalu "HANCUR RIBUAN KM SEBELUM PINTU".
 - **Narasi:** "Di lubang hitam kecil, sepuluh kali massa Matahari, jari-jari pintunya hanya tiga puluh kilometer. Tapi tubuhmu sudah hancur ribuan kilometer sebelum sampai ke pintu itu."
-- **Catatan:** ±30 km adalah jari-jari horizon (lebar ±60 km). Pemilik memilih kalimat "jari-jari pintunya hanya tiga puluh kilometer" (19 Des 2026); kalimat ini menunggu rekam ulang dengan suara Brave, lalu timing adegan 4–6 diukur ulang. Lihat catatan koreksi di `NASKAH.md`.
+- **Catatan:** ±30 km adalah jari-jari horizon (lebar ±60 km). Pemilik memilih kalimat "jari-jari pintunya hanya tiga puluh kilometer" (19 Des 2026); kalimat ini sudah direkam ulang dengan suara Brave.
 
-## Adegan 5 — Twist Sagittarius A* (30,12–44,36 dtk)
+## Adegan 5 — Twist Sagittarius A* (30,40–44,64 dtk)
 - **Visual:** lubang hitam raksasa dengan cincin akresi memenuhi frame, berlabel "SAGITTARIUS A*"; siluet manusia kecil yang utuh melintasi garis pintu; angka massa muncul saat diucapkan.
 - **Teks layar:** "4,3 JUTA× MATAHARI", "JARI-JARI PINTU ±12,7 JUTA KM", label sumber kecil "EHT/GRAVITY".
 - **Narasi:** "Anehnya, lubang hitam raksasa di pusat galaksi kita, empat koma tiga juta kali massa Matahari, pintunya dua belas koma tujuh juta kilometer. Di pintu itu, beda tarikan kaki dan kepalamu hampir nol. Kamu masuk dalam keadaan utuh."
 
-## Adegan 6 — Penutup jujur + loop (44,36–51,18 dtk)
-- **Visual:** siluet utuh mengecil masuk ke lubang hitam besar; muncul tanda tanya besar; komposisi kembali persis ke siluet + dua panah adegan 1 (loop mulus). Narasi selesai di 50,88; sisa 0,30 detik dipakai untuk transisi loop.
+## Adegan 6 — Penutup jujur + loop (44,64–51,46 dtk)
+- **Visual:** siluet utuh mengecil masuk ke lubang hitam besar; muncul tanda tanya besar; komposisi kembali persis ke siluet + dua panah adegan 1 (loop mulus). Narasi selesai di 51,16; sisa 0,30 detik dipakai untuk transisi loop.
 - **Teks layar:** "DI DALAMNYA? BELUM ADA YANG TAHU PASTI." + label kecil "SIMULASI • SUMBER: NASA, EHT".
 - **Narasi:** "Tapi sekali masuk, tidak ada jalan kembali. Dan apa yang terjadi di dalamnya, sampai hari ini belum ada yang tahu pasti."
 

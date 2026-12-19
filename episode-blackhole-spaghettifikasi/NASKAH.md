@@ -14,3 +14,5 @@ Timing per adegan dari file narasi terukur. Kata narasi tidak diubah.
 | 6 | 44,64–51,16 | Tapi sekali masuk, tidak ada jalan kembali. Dan apa yang terjadi di dalamnya, sampai hari ini belum ada yang tahu pasti. |
 
 Subtitle per frasa mengikuti timing narasi; kata yang sudah terucap berubah warna (karaoke).
+Narasi selesai di 51,16; file narasi 51,46 detik (0,30 detik terakhir hening, dipakai untuk transisi loop).
+Timing adegan 4–6 dicek 19 Des 2026 dengan membandingkan rekaman lama dan baru: audio identik sampai awal adegan 4, dan sisa audio setelah adegan 4 bergeser tepat +0,28 detik.
