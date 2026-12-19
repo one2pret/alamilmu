@@ -17,7 +17,7 @@ Judul kerja: **"Diregangkan Seperti Spageti"** — satu ide: jatuh ke lubang hit
 7. Muse sudah merender versi uji sendiri (v3: 51,17 dtk, 1080×1920, 30fps, −16,7 LUFS) sebagai pembanding. Sekarang pemilik ingin **Claude menguji membuat videonya** dari narasi yang sama.
 
 ## File yang disertakan
-- `blackhole-narasi-brave.wav` — narasi final Brave (51,18 dtk, −18,7 LUFS). Ini sumber timing; video mengikuti narasi.
+- `blackhole-narasi-brave.wav` — narasi Brave (51,18 dtk, −18,7 LUFS). Ini sumber timing; video mengikuti narasi. Kalimat adegan 4 di file ini masih versi lama ("selebar") dan menunggu rekam ulang.
 - `blackhole-narasi-brave.mp3` — versi dengar.
 - `NASKAH.md` — naskah 6 adegan + timing per adegan + subtitle per frasa.
 - `STORYBOARD.md` — storyboard 6 adegan (visual, label, kartu judul).
@@ -30,6 +30,6 @@ Render video 9:16 (1080×1920, 30fps) gaya Bumi Bercerita dari narasi di atas:
 - Cincin akresi untuk lubang hitam; adegan 5 siluet utuh melintasi pintu Sagittarius A*; penutup loop kembali ke komposisi adegan 1.
 - Label "SIMULASI • SUMBER: NASA, EHT" di penutup. AI-content label ON saat unggah (narasi sintetis Brave).
 - Loudness final ±−16 LUFS; QC terukur (ffprobe, loudness, cek frame tiap adegan), laporkan PASS/REVIEW/FAIL apa adanya.
-- Angka 30 km dan 12,7 juta km adalah jari-jari horizon; label layar memakai "JARI-JARI". Kata "selebar" di narasi adegan 4 masih menunggu keputusan pemilik (lihat catatan koreksi di NASKAH.md).
+- Angka 30 km dan 12,7 juta km adalah jari-jari horizon; label layar memakai "JARI-JARI". Kalimat narasi adegan 4 diganti pemilik jadi "jari-jari pintunya hanya tiga puluh kilometer" (19 Des 2026) dan menunggu rekam ulang Brave; render final memakai rekaman baru itu, dengan timing diukur ulang (lihat catatan koreksi di NASKAH.md).
 - Jangan mengubah kata narasi; jangan menambah angka/klaim di luar SUMBER.md; jangan menggambar wajah Hawking (nama + judul buku saja); jangan memakai visual/musik @bumibercerita.idn.
 - Hasil render + laporan QC dikembalikan untuk dibandingkan dengan versi Muse; pemilik yang memutuskan mana yang lanjut. Publikasi HOLD sampai pemilik menonton dan mendengar.

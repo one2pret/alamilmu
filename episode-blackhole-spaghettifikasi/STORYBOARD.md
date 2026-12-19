@@ -1,10 +1,10 @@
 # Storyboard — Alam & Ilmu: "Diregangkan Seperti Spageti" (Black Hole & Tubuh Kita)
 
-Status: brief disetujui pemilik 19 Des 2026. Gaya: **Bumi Bercerita** (pilihan terakhir pemilik; tekniknya diadopsi, visual/narasi/musik @bumibercerita.idn TIDAK diambil). Narasi sudah direkam (suara **Brave**, 51,18 detik); storyboard ini mengikuti timing narasi di `NASKAH.md`. Status produksi: uji render.
+Status: brief disetujui pemilik 19 Des 2026. Gaya: **Bumi Bercerita** (pilihan terakhir pemilik; tekniknya diadopsi, visual/narasi/musik @bumibercerita.idn TIDAK diambil). Narasi sudah direkam (suara **Brave**, 51,18 detik); storyboard ini mengikuti timing narasi di `NASKAH.md`. Kalimat adegan 4 menunggu rekam ulang, jadi timing adegan 4–6 dan total durasi masih sementara. Status produksi: uji render.
 
 Satu ide: yang membunuhmu di lubang hitam bukan gravitasinya, tapi perbedaan gravitasi antara kakimu dan kepalamu — dan lubang hitam yang lebih besar justru lebih lembut di pintunya.
 
-Format: 9:16 (1080×1920, 30fps), total 51,18 detik (durasi mengikuti narasi terukur), 6 adegan. Shot panjang dengan push-in pelan, bukan potongan cepat. Subtitle karaoke (kata yang sudah terucap berubah warna). Label simulasi di layar. Sumber di layar: NASA; EHT/GRAVITY untuk massa Sagittarius A*.
+Format: 9:16 (1080×1920, 30fps), total 51,18 detik pada rekaman lama (durasi mengikuti narasi terukur; diukur ulang setelah rekam ulang adegan 4), 6 adegan. Shot panjang dengan push-in pelan, bukan potongan cepat. Subtitle karaoke (kata yang sudah terucap berubah warna). Label simulasi di layar. Sumber di layar: NASA; EHT/GRAVITY untuk massa Sagittarius A*.
 
 ---
 
@@ -26,8 +26,8 @@ Format: 9:16 (1080×1920, 30fps), total 51,18 detik (durasi mengikuti narasi ter
 ## Adegan 4 — Lubang hitam kecil (20,72–30,12 dtk)
 - **Visual:** lubang hitam kecil dengan cincin akresi, berlabel "10× MATAHARI"; garis jarak dari siluet ke lubang hitam; siluet meregang dan terurai jadi aliran partikel jauh sebelum menyentuh pintu.
 - **Teks layar:** label angka muncul saat diucapkan: "JARI-JARI PINTU ±30 KM", lalu "HANCUR RIBUAN KM SEBELUM PINTU".
-- **Narasi:** "Di lubang hitam kecil, sepuluh kali massa Matahari, pintunya hanya selebar tiga puluh kilometer. Tapi tubuhmu sudah hancur ribuan kilometer sebelum sampai ke pintu itu."
-- **Catatan:** ±30 km adalah jari-jari horizon, bukan lebarnya (lebar ±60 km). Kata "selebar" di narasi masih menunggu keputusan pemilik; lihat catatan koreksi di `NASKAH.md`. Label layar memakai "JARI-JARI" supaya angka di layar benar.
+- **Narasi:** "Di lubang hitam kecil, sepuluh kali massa Matahari, jari-jari pintunya hanya tiga puluh kilometer. Tapi tubuhmu sudah hancur ribuan kilometer sebelum sampai ke pintu itu."
+- **Catatan:** ±30 km adalah jari-jari horizon (lebar ±60 km). Pemilik memilih kalimat "jari-jari pintunya hanya tiga puluh kilometer" (19 Des 2026); kalimat ini menunggu rekam ulang dengan suara Brave, lalu timing adegan 4–6 diukur ulang. Lihat catatan koreksi di `NASKAH.md`.
 
 ## Adegan 5 — Twist Sagittarius A* (30,12–44,36 dtk)
 - **Visual:** lubang hitam raksasa dengan cincin akresi memenuhi frame, berlabel "SAGITTARIUS A*"; siluet manusia kecil yang utuh melintasi garis pintu; angka massa muncul saat diucapkan.
