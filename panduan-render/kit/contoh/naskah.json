@@ -1,0 +1,10 @@
+{
+ "nama": "contoh",
+ "narasi": "../../../episode-galaksi-pos1/galaksi-pos1-narasi-brave.wav",
+ "durasi": 12.5,
+ "adegan": [
+  {"mulai": 0.0, "selesai": 4.6, "teks": "Terakhir kali Bumi berada di sisi galaksi ini, dinosaurus baru mulai muncul."},
+  {"mulai": 4.6, "selesai": 12.5, "teks": "Matahari tidak diam. Ia membawa Bumi, dan kamu, mengelilingi pusat Bima Sakti, sekitar delapan ratus ribu kilometer per jam."}
+ ],
+ "sfx": [["dentum",0,0.45],["klik",2.85,72,0.7,0.16],["whoosh",5.0,1.8,0.35],["naik",9.9,1.5,50,62,0.045]]
+}

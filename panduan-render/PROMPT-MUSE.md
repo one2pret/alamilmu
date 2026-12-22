@@ -1,0 +1,60 @@
+# Prompt Siap Tempel untuk Muse
+
+## 1. Prompt belajar (sekali saja)
+
+```
+Baca panduan-render/PANDUAN.md di repo one2pret/alamilmu sampai selesai.
+Lalu jalankan kit/ dengan folder contoh, dari siapkan.sh sampai periksa.py.
+Buka lembar-cek.jpg dan lihat sendiri hasilnya.
+
+Laporkan:
+1. Langkah mana yang berhasil dan mana yang gagal, dengan pesan errornya.
+2. Hasil periksa.py apa adanya.
+3. Tiga hal di gambar contoh yang menurutmu masih bisa lebih baik.
+
+Kalau gcc, npm, atau ffmpeg tidak ada, berhenti dan bilang. Jangan mengganti diam-diam dengan cara lain.
+```
+
+## 2. Prompt latihan (sebelum episode sungguhan)
+
+```
+Salin kit/contoh menjadi latihan baru. Buat 10 detik video tentang: [SATU IDE].
+
+Sebelum menulis kode, jawab dulu:
+- Apa satu gambar utamanya, dalam satu kalimat?
+- Apa yang bergerak, dan rumus apa yang menentukan geraknya?
+- Apa yang penonton lihat di detik ke-0?
+- Kesalahan fisika apa yang paling mudah terjadi di gambar ini?
+
+Lalu tulis adegan.py, jalankan perintah cek pada minimal 8 waktu, dan buka lembarnya.
+Tulis minimal tiga cacat yang kamu lihat, perbaiki, lalu cek ulang. Baru render.
+```
+
+## 3. Prompt produksi episode
+
+```
+Kerjakan episode-[NAMA] memakai panduan-render/kit.
+Bahan: NASKAH.md, narasi Brave .wav, dan catatan visual di VALIDASI-CLAUDE.md.
+
+Aturan:
+- Label muncul tepat saat katanya diucapkan. Ambil waktunya dari kata.json.
+- Satu pesan besar dalam satu waktu. Satu warna untuk satu arti.
+- Semua posisi benda dihitung, bukan dikira-kira.
+- Jangan render penuh sebelum lembar-cek.jpg dibuka dan cacatnya dibetulkan.
+- Setelah render, jalankan periksa.py dan lihat minimal 8 frame dari MP4 final.
+
+Kirim sebagai PR berisi video, kode, dan QC-RENDER.md. Di QC tulis:
+hasil ukur, penyederhanaan fisika, perbedaan dari naskah, dan yang BELUM dicek.
+Status HOLD sampai pemilik menonton dan mendengar.
+```
+
+## 4. Prompt menilai hasil sendiri
+
+```
+Buka frame dari MP4 final. Untuk setiap frame jawab:
+1. Ke mana mata tertuju pertama kali? Apakah itu hal yang sedang dibicarakan narasi?
+2. Adakah teks yang terpotong, bertumpuk, atau sulit dibaca di layar ponsel?
+3. Kalau narasinya dimatikan, apakah gambarnya mengatakan hal yang benar?
+4. Apa satu hal yang paling mengganggu? Perbaiki itu dulu.
+Jangan menulis "sudah bagus" tanpa menyebut frame dan detiknya.
+```
