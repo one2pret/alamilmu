@@ -1,0 +1,10 @@
+{
+ "nama": "contoh-solstis",
+ "narasi": "../../../episode-solstis-desember/solstis-narasi-brave.wav",
+ "durasi": 13.4,
+ "adegan": [
+  {"mulai": 0, "selesai": 6.3, "teks": "Kalau kamu di Jakarta, hari ini siang terpanjang setahun. Kalau kamu di Medan, justru yang terpendek."},
+  {"mulai": 6.3, "selesai": 13.4, "teks": "Di Sabang, siangnya sekitar sebelas jam empat puluh tujuh menit. Di Rote, dua belas jam empat puluh lima menit."}
+ ],
+ "sfx": [["whoosh",0,1.1,0.35],["klik",0.5,74,0.35,0.16],["klik",4.05,69,0.35,0.16],["naik",7.6,2.0,45,57,0.045],["naik",11.0,1.4,50,62,0.045],["dentum",12.2,0.4]]
+}
