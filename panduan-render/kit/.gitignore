@@ -1,0 +1,7 @@
+*.so
+__pycache__/
+mix.wav
+*.mp4
+*.jpg
+kata.json
+bag.txt
