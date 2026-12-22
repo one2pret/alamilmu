@@ -1,6 +1,8 @@
 # Panduan Render Gaya Claude — untuk Muse
 
 Tujuan: Muse bisa membuat video Simulasi Bersih dengan mutu setara solstis, heliosfer, dan galaksi Pos 1.
+**Lanjutan:** `KEMAMPUAN.md` berisi katalog infografis, efek, dan pelajaran tiap episode.
+
 Isi paket: panduan ini, `PROMPT-MUSE.md` (siap tempel), dan `kit/` (kode yang bisa dijalankan).
 
 ## Rahasianya: urutan kerja, bukan satu prompt
@@ -36,6 +38,8 @@ Episode baru: salin folder `contoh`, lalu ubah dua file.
   - `hamparan(x, t, k)`: garis, penanda, label.
 
 Alat di `mesin.py`: `ease`, `muncul`, `tampil`, `kunci` (gerak), `proyeksi` (3D ke layar), `teks`, `garis`, `titik`, `penanda`, `label_besar`, `label_sumber`. Subtitle per kata otomatis.
+
+Contoh kedua dan ketiga: `kit/contoh-solstis` (peta + batang perbandingan) dan `kit/contoh-heliosfer` (gelembung, angin surya, penggaris, sinar kosmik).
 
 Contoh yang lebih lengkap: `episode-heliosfer/render-claude/` dan `episode-galaksi-pos1/render-claude/` (setelah PR #10 di-merge). Kode itu dibuat khusus per episode, jadi pakai sebagai bacaan, bukan untuk dijalankan langsung.
 

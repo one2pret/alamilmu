@@ -1,0 +1,12 @@
+{
+ "nama": "contoh-heliosfer",
+ "narasi": "../../../episode-heliosfer/heliosfer-narasi-brave.wav",
+ "durasi": 27.4,
+ "adegan": [
+  {"mulai": 0, "selesai": 5.8, "teks": "Hanya dua wahana yang pernah bekerja di luar gelembung raksasa ini. Dan kamu tinggal di dalamnya."},
+  {"mulai": 5.8, "selesai": 12.72, "teks": "Matahari terus meniupkan partikel ke segala arah, sekitar empat ratus kilometer per detik. Namanya angin surya."},
+  {"mulai": 12.72, "selesai": 20.2, "teks": "Angin itu mendesak gas antarbintang, sampai sekitar empat kali jarak Neptunus. Terbentuklah gelembung bernama heliosfer."},
+  {"mulai": 20.2, "selesai": 27.36, "teks": "Ini bukan dinding padat. Tapi sebagian besar sinar kosmik dari galaksi tertahan di sini, sebelum sampai ke planet-planet."}
+ ],
+ "sfx": [["dentum",0,0.45],["klik",4.15,69,0.5,0.16],["whoosh",5.3,1.6,0.35],["naik",8.8,1.2,45,57,0.045],["whoosh",12.3,1.6,0.35],["klik",15.4,69,0.4,0.12],["klik",15.75,71,0.4,0.12],["klik",16.1,72,0.4,0.12],["klik",16.45,76,0.4,0.14],["dentum",18.95,0.6],["klik",24.35,65,0.5,0.16]]
+}

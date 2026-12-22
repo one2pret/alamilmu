@@ -32,7 +32,7 @@ void gambar(int n,const float*v,const float*P,unsigned char*out){
  blur(Q,T,w4,h4,2);blur(Q,T,w4,h4,4);blur(Q,T,w4,h4,7);
  unsigned rs=2463534242u+(unsigned)(P[15]*6007);
  for(int y=0;y<H;y++){float v2=(y+.5f)/4-.5f;int y0=(int)floorf(v2);float fy=v2-y0;int y1=y0+1;y0=y0<0?0:y0;y1=y1>=h4?h4-1:y1;
-  float dk=(1-P[16]*ss(290,345,y)*(1-ss(465,530,y)))*(1-P[16]*ss(1130,1200,y)*(1-ss(1250,1400,y)));
+  float dk=(1-P[16]*ss(180,350,y)*(1-ss(430,640,y)))*(1-P[16]*ss(1040,1190,y)*(1-ss(1250,1480,y)));
   for(int x=0;x<W;x++){float u=(x+.5f)/4-.5f;int x0=(int)floorf(u);float fx=u-x0;int x1=x0+1;x0=x0<0?0:x0;x1=x1>=w4?w4-1:x1;
    float*a=Q+(y0*w4+x0)*3,*b=Q+(y0*w4+x1)*3,*e=Q+(y1*w4+x0)*3,*f=Q+(y1*w4+x1)*3,*p=A+(y*W+x)*3;unsigned char*o=out+(y*W+x)*4;
    rs^=rs<<13;rs^=rs>>17;rs^=rs<<5;float nz=((rs&65535)/65536.f-.5f)*1.6f; /* derau halus: mencegah garis-garis di bidang gelap */

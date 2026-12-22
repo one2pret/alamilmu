@@ -58,3 +58,25 @@ Buka frame dari MP4 final. Untuk setiap frame jawab:
 4. Apa satu hal yang paling mengganggu? Perbaiki itu dulu.
 Jangan menulis "sudah bagus" tanpa menyebut frame dan detiknya.
 ```
+
+## 5. Prompt belajar infografis dan efek
+
+```
+Baca panduan-render/KEMAMPUAN.md dan episode-galaksi-pos1/EVALUASI-CLAUDE-KIT.md.
+Jalankan uji.py, galeri.py, peta.py, lalu render contoh-solstis dan contoh-heliosfer.
+
+Setelah itu buat latihan 10 detik dengan topik BUKAN astronomi, memakai:
+- satu infografis dari infografis.py, dengan data yang punya sumber
+- satu efek dari efek.py yang dipakai untuk arti baru
+
+Sebelum menulis kode, tulis tiga ide gambar yang berbeda, pilih satu, dan jelaskan kenapa dua lainnya ditolak.
+Kirim adegan.py, naskah.json, lembar-cek.jpg, dan QC-RENDER.md sebagai PR.
+```
+
+## 6. Prompt memilih infografis
+
+```
+Untuk tiap adegan di naskah, isi tabel ini sebelum menggambar:
+| Adegan | Pertanyaan penonton | Infografis | Data + sumber | Kata saat mulai | Kata saat selesai |
+Kalau tidak ada pertanyaan yang dijawab, tulis "tidak perlu infografis".
+```
