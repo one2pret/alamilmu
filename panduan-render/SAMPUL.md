@@ -84,6 +84,9 @@ Warna lain hanya boleh datang dari simulasinya. Teks tidak memakai biru, hijau, 
 ## 6. Daftar cek
 
 - [ ] `sampul.py` menulis `OK`.
+- [ ] Ejaan dibaca huruf demi huruf dan sama dengan NASKAH.md. Program tidak memeriksa ejaan.
+- [ ] Gambar tetap dikenali kalau judulnya ditutup.
+- [ ] Arah gerak dan arah gaya di gambar sama dengan isi naskah.
 - [ ] Di gambar terkecil (lebar 90 px), kata kuning masih terbaca.
 - [ ] Kalimat utuh di potongan 3:4.
 - [ ] Tidak ada teks menabrak gambar utama atau panah.
