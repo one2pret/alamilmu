@@ -19,6 +19,7 @@ Untuk episode baru, tulis `sampul.json` di folder episode:
 ```
 
 - `detik`, `geser`, `skala`: momen dan posisi simulasi. Subtitle dan label video otomatis tidak ikut.
+- `terang`: 1 = asli. Naikkan 1,2-2 kalau simulasi redup setelah `skala` diperbesar.
 - `latar`: nama gambar 1080x1920 **tanpa teks**, kalau latar tidak berasal dari `adegan.py`.
 - `sampul_gambar(x,t,k)` di `adegan.py`: tempat menggambar tanda, panah, atau siluet.
 
@@ -67,6 +68,7 @@ Warna lain hanya boleh datang dari simulasinya. Teks tidak memakai biru, hijau, 
 - **Pola `cerita`:** keadaan + kejutan. "Terakhir kali Bumi di sini, / dinosaurus baru muncul."
 - **Pola `angka`:** angka + pertanyaan. "Kamu sedang melaju 828.000 km/jam / Kenapa tidak terasa?"
 - Baca hanya teks yang tersisa di potongan 3:4. Kalimatnya harus tetap utuh.
+- **Sebut bendanya.** Orang yang belum menonton harus paham apa yang panjang, cepat, atau besar. "Jakarta terpanjang" kurang, "siang Jakarta terpanjang" jelas.
 - Janji di sampul harus dijawab di video, sebaiknya sama dengan kalimat pertamanya.
 - Angka harus sudah lolos `VALIDASI-CLAUDE.md`. Tidak boleh lebih heboh dari videonya.
 - Jangan menaruh sumber, nama akun, nomor seri, atau label simulasi. Semua itu tidak terbaca di ukuran kecil dan sudah ada di video atau caption.

@@ -92,7 +92,8 @@ Lalu buat sampul untuk episode-[NAMA]:
 2. Tulis sampul.json dan, kalau perlu, sampul_gambar() di adegan.py.
 3. Jalankan sampul.py sampai hasilnya OK.
 4. Buka sampul-cek.jpg. Tulis dua kelemahan yang kamu lihat, perbaiki, lalu ulangi.
-5. Push sampul.png, sampul-cek.jpg, dan sampul.json.
+5. Tulis SAMPUL-CATATAN.md: lima pilihan teks, alasan memilih, dan dua kelemahan yang kamu perbaiki.
+6. Push sampul.png, sampul-cek.jpg, sampul.json, dan SAMPUL-CATATAN.md.
 
 Jangan mengubah huruf, warna, atau batas di kit/sampul.py.
 Kalau standarnya terasa kurang cocok, tulis usulannya, jangan langsung diganti.
