@@ -65,8 +65,9 @@ if __name__=='__main__':
     else:
         import mesin as m,importlib.util
         q=importlib.util.spec_from_file_location('adegan',F+'/adegan.py');ad=importlib.util.module_from_spec(q);q.loader.exec_module(ad)
-        k=list(ad.kamera(t));k[4]*=J.get('skala',1);g=J.get('geser',[0,0]);k[5]+=g[0];k[6]+=g[1];asli=ad.kamera;ad.kamera=lambda _:tuple(k)
-        E=m.Episode(F);h=ad.hamparan;ad.hamparan=lambda *a:None;E.subtitle=lambda *a:None;buf=E.frame(ad,t).copy()
+        k=list(ad.kamera(t));k[4]*=J.get('skala',1);g=J.get('geser',[0,0]);k[5]+=g[0];k[6]+=g[1];ad.kamera=lambda _:tuple(k)
+        buf=np.zeros((H,W,4),np.uint8);v=np.ascontiguousarray(ad.partikel(t),'f4')          # hanya partikel: tanpa subtitle dan label, tanpa kata.json
+        P=np.array([*k[0],*k[1],*k[2],*k[3],k[4],k[5],k[6],t,.5],'f4');m._l.gambar(len(v),m._p(v),m._p(P),m._p(buf))
     s,x=konteks(buf);gelapkan(x)
     if ad is not None and hasattr(ad,'sampul_gambar'):ad.sampul_gambar(x,t,tuple(k))
     teks_sampul(x,J['pola'],J['atas'],J.get('bawah',[]));sys.exit(0 if simpan(s,F+'/sampul.png') else 1)
