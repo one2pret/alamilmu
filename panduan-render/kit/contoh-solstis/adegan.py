@@ -15,3 +15,7 @@ def hamparan(x,t,k):
     batang_banding(x,t,[('SABANG',11+47/60,'±11 J 47 M',BIRU,6.6,7.5,9.6),('ROTE',12.75,'±12 J 45 M',EMAS,10.6,11.0,12.4)],
         kotak=(100,922,860),selisih=('SELISIH ±58 MENIT',12.3),nol='0 JAM')
     label_sumber(x,'SIMULASI TIDAK BERSKALA  •  WAKTU SOLSTIS: BMKG','LAMA SIANG: HITUNGAN ASTRONOMIS')
+def sampul_gambar(x,t,k):      # dua kota yang disebut di sampul harus terlihat di peta (lihat ../../SAMPUL.md)
+    import sampul as s
+    for n,la,lo,dx,dy in(('JAKARTA',-6.2,106.82,40,138),('MEDAN',3.59,98.67,20,-56)):
+        q=kota(la,lo,t,k);s.tanda(x,q,34);s.baris(x,n,q[1]+dy,90,s.PUTIH,q[0]+dx)

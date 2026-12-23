@@ -1,6 +1,6 @@
 """Standar sampul Alam & Ilmu. Aturannya di ../SAMPUL.md
 python3 sampul.py <folder>          -> <folder>/sampul.png + sampul-cek.jpg   (baca <folder>/sampul.json)
-sampul.json: {"pola":"cerita"|"angka", "atas":[...], "bawah":[...], "detik":3.2, "geser":[0,0], "skala":1}
+sampul.json: {"pola":"cerita"|"angka", "atas":[...], "bawah":[...], "detik":3.2, "geser":[0,0], "skala":1, "terang":1}
              "latar":"gambar.png" kalau latar bukan dari adegan.py (1080x1920, TANPA teks)
 adegan.py boleh punya sampul_gambar(x,t,k): tanda, panah, atau siluet di atas simulasi."""
 import sys,os,json,numpy as np,cairocffi as C
@@ -33,11 +33,15 @@ def teks_sampul(x,pola,atas,bawah):
     if len(atas)>len(P['atas']) or len(bawah)>len(P['bawah']):raise SystemExit(f'pola {pola}: maksimal {len(P["atas"])} baris atas, {len(P["bawah"])} baris bawah')
     b=P['bawah'] if len(bawah)>1 else [(1545,150,PUTIH)] if pola=='cerita' else P['bawah']
     for L,q in((atas,P['atas']),(bawah,b)):
+        q=[list(r) for r in q[:len(L)]]
+        x.select_font_face('Anton');x.set_font_size(100);muat=[min(1,LEBAR/x.text_extents(s.upper())[2]*100/r[1]) for s,r in zip(L,q)]
+        if L is atas and len(q)>1:                      # baris yang mengecil dirapatkan supaya jaraknya tetap seragam
+            for i in range(len(q)-1):q[i][0]+=.86*sum(r[1]*(1-f) for r,f in list(zip(q,muat))[i+1:])
         for s,(y,u,w) in zip(L,q):baris(x,s.upper(),y,u,w)
 def tanda(x,p,r=44,warna=KUNING):      # titik yang dimaksud kata "di sini", "kamu", "Bumi"
     for rr,al in((80,.2),(48,.36),(30,.64)):
         g=C.RadialGradient(p[0],p[1],0,p[0],p[1],rr);g.add_color_stop_rgba(0,1,.8,.36,al);g.add_color_stop_rgba(1,1,.72,.25,0);x.set_source(g);x.new_path();x.arc(p[0],p[1],rr,0,7);x.fill()
-    x.new_path();x.arc(p[0],p[1],16,0,7);x.set_source_rgb(1,.95,.78);x.fill();x.new_path();x.arc(p[0],p[1],r,0,7);x.set_source_rgb(*warna);x.set_line_width(8);x.stroke()
+    x.new_path();x.arc(p[0],p[1],21,0,7);x.set_source_rgba(0,0,0,.7);x.fill();x.new_path();x.arc(p[0],p[1],15,0,7);x.set_source_rgb(1,.95,.78);x.fill();x.new_path();x.arc(p[0],p[1],r,0,7);x.set_source_rgba(0,0,0,.8);x.set_line_width(20);x.stroke();x.new_path();x.arc(p[0],p[1],r,0,7);x.set_source_rgb(*warna);x.set_line_width(8);x.stroke()
 def panah(x,a,k1,k2,b,warna=KUNING,tebal=12):   # lengkung dari kata ke benda: awal, dua titik kendali, ujung
     x.set_line_cap(C.LINE_CAP_ROUND);x.set_source_rgb(*warna);x.set_line_width(tebal);x.new_path();x.move_to(*a);x.curve_to(*k1,*k2,*b);x.stroke();q=atan2(b[1]-k2[1],b[0]-k2[0])
     for s in(1,-1):x.move_to(*b);x.line_to(b[0]+42*cos(q+pi+s*.55),b[1]+42*sin(q+pi+s*.55));x.stroke()
@@ -68,6 +72,9 @@ if __name__=='__main__':
         k=list(ad.kamera(t));k[4]*=J.get('skala',1);g=J.get('geser',[0,0]);k[5]+=g[0];k[6]+=g[1];ad.kamera=lambda _:tuple(k)
         buf=np.zeros((H,W,4),np.uint8);v=np.ascontiguousarray(ad.partikel(t),'f4')          # hanya partikel: tanpa subtitle dan label, tanpa kata.json
         P=np.array([*k[0],*k[1],*k[2],*k[3],k[4],k[5],k[6],t,.5],'f4');m._l.gambar(len(v),m._p(v),m._p(P),m._p(buf))
+    if J.get('terang',1)!=1:                 # skala besar menyebar partikel jadi redup: naikkan 1.2-2
+        import cv2
+        buf=np.ascontiguousarray(cv2.convertScaleAbs(buf,alpha=J['terang']))
     s,x=konteks(buf);gelapkan(x)
     if ad is not None and hasattr(ad,'sampul_gambar'):ad.sampul_gambar(x,t,tuple(k))
     teks_sampul(x,J['pola'],J['atas'],J.get('bawah',[]));sys.exit(0 if simpan(s,F+'/sampul.png') else 1)
