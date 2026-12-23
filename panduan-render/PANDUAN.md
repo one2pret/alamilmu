@@ -90,6 +90,8 @@ Contoh yang lebih lengkap: `episode-heliosfer/render-claude/` dan `episode-galak
 
 ## Daftar cek sebelum PR
 
+- [ ] Sampul dibuat dengan `kit/sampul.py` sesuai [SAMPUL.md](SAMPUL.md) dan disetujui pemilik.
+
 - [ ] Semua angka punya sumber atau hitungan
 - [ ] Hook tidak mirip kalimat pembuka referensi
 - [ ] Detik ke-0 menarik tanpa suara

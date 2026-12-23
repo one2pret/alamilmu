@@ -80,3 +80,20 @@ Untuk tiap adegan di naskah, isi tabel ini sebelum menggambar:
 | Adegan | Pertanyaan penonton | Infografis | Data + sumber | Kata saat mulai | Kata saat selesai |
 Kalau tidak ada pertanyaan yang dijawab, tulis "tidak perlu infografis".
 ```
+
+## 7. Prompt belajar dan membuat sampul
+
+```
+Baca panduan-render/SAMPUL.md di repo one2pret/alamilmu sampai selesai.
+Jalankan kit/siapkan.sh, lalu kit/sampul.py contoh-heliosfer, dan buka sampul-cek.jpg.
+
+Lalu buat sampul untuk episode-[NAMA]:
+1. Tulis 5 pilihan teks, masing-masing 3-8 kata. Beri alasan singkat, pilih satu.
+2. Tulis sampul.json dan, kalau perlu, sampul_gambar() di adegan.py.
+3. Jalankan sampul.py sampai hasilnya OK.
+4. Buka sampul-cek.jpg. Tulis dua kelemahan yang kamu lihat, perbaiki, lalu ulangi.
+5. Push sampul.png, sampul-cek.jpg, dan sampul.json.
+
+Jangan mengubah huruf, warna, atau batas di kit/sampul.py.
+Kalau standarnya terasa kurang cocok, tulis usulannya, jangan langsung diganti.
+```

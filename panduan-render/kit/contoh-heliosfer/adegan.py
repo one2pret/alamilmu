@@ -34,3 +34,6 @@ def hamparan(x,t,k):
     teks(x,'BUKAN DINDING PADAT',510,1130,44,BIRU,tampil(20.5,22.0,t),700,rata='c',jarak=2)
     label_besar(x,'SINAR KOSMIK','SEBAGIAN BESAR TERTAHAN',KORAL,tampil(24.35,27.6,t),58)
     label_sumber(x,'SIMULASI  •  TIDAK BERSKALA  •  SUMBER: NASA, NOAA','BENTUK: ILUSTRASI, MASIH DITELITI')
+def sampul_gambar(x,t,k):      # tanda "kamu" di Bumi untuk sampul (lihat ../../SAMPUL.md)
+    import sampul as s
+    m=proyeksi([0,0,0],k);s.tanda(x,m,34);s.panah(x,(845,640),(960,720),(900,m[1]-130),(m[0]+52,m[1]-34))
