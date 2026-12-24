@@ -1,37 +1,36 @@
 {
- "nama": "pos2-v2-sampel",
- "narasi": "BELUM ADA",
- "sampel": true,
- "durasi": 41.4,
+ "nama": "galaksi-pos2-v2-final",
+ "narasi": "pos2-v2-narasi-brave.wav",
+ "durasi": 43.4,
  "adegan": [
   {
-   "mulai": 0.0,
-   "selesai": 4.26,
+   "mulai": 0,
+   "selesai": 4.12,
    "teks": "Merasa tahun ini cuma jalan di tempat? Coba lihat dari galaksi."
   },
   {
-   "mulai": 4.76,
-   "selesai": 11.0,
+   "mulai": 4.62,
+   "selesai": 10.34,
    "teks": "Dilihat dari Matahari, Bumi memang cuma berputar. Setahun sekali, kembali ke titik yang sama."
   },
   {
-   "mulai": 11.5,
-   "selesai": 19.28,
+   "mulai": 10.84,
+   "selesai": 19.34,
    "teks": "Tapi Matahari juga berjalan mengelilingi galaksi, dan kamu ikut. Putaran itu terentang, sampai hampir jadi garis lurus."
   },
   {
-   "mulai": 19.78,
-   "selesai": 27.03,
+   "mulai": 19.84,
+   "selesai": 27.94,
    "teks": "Selama kamu tidur delapan jam, kamu maju lebih dari enam juta kilometer. Dalam setahun, sekitar tujuh miliar."
   },
   {
-   "mulai": 27.53,
-   "selesai": 33.93,
+   "mulai": 28.94,
+   "selesai": 34.9,
    "teks": "Kadang Bumi tertinggal di belakang Matahari. Kadang Bumi di depan. Tapi dua-duanya tetap maju."
   },
   {
-   "mulai": 34.43,
-   "selesai": 40.08,
+   "mulai": 35.9,
+   "selesai": 42.28,
    "teks": "Jadi, tahun ini kamu tidak jalan di tempat. Tahun depan, kamu mau sampai di mana?"
   }
  ],

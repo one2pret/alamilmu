@@ -12,9 +12,9 @@ R_=np.random.default_rng(5);N=130000;U=np.sort(R_.random(N));JX=R_.normal(0,1,(N
 Z1=(w(1,'galaksi',akhir=True)-.15,A[1]+.75)                       # Bumi besar mengecil jadi titik di orbit
 SAMA=w(2,'sama');JLN=w(3,'berjalan');TRK=w(3,'terentang');LRS=w(3,'lurus')
 Z2=(A[3]-.45,A[3]+.7);TH=w(4,'Dalam');Z3=(TH-.25,TH+.85)           # masuk ke orang tidur, lalu keluar ke 1 tahun
-Z4=(A[4]-.45,A[4]+.45);BLK=w(5,'belakang');DPN=w(5,'depan');TTP=w(5,'tetap')
+Z4=(A[4]-.45,A[4]+.45);BLK=w(5,'belakang');DPN=w(5,'depan');TTP=w(5,'dua-duanya')
 Z5=(A[5]-.45,A[5]+.7);DPN6=w(6,'depan')
-GA=(w(3,'mengelilingi')-.1,w(3,'mengelilingi')+.95);GB=(w(3,'ikut')+.2,w(3,'ikut')+1.15)   # mundur sampai seluruh galaksi terlihat, lalu kembali
+GA=(w(3,'mengelilingi')-.1,w(3,'mengelilingi')+.95);GB=(w(3,'Putaran')-.8,w(3,'Putaran')+.2)   # mundur sampai seluruh galaksi terlihat, lalu kembali
 def gz(t):return ease(*GA,t)*(1-ease(*GB,t))
 def maju(t):return 1.25*ease(JLN-.1,JLN+1.1,t) if t<TRK else exp(kunci([(0,0,log(1.25)),(TRK,LRS+.1,log(ASLI))],t))
 _tx=np.linspace(0,DUR+1,4201);F_=np.interp(_tx,[0,Z1[0],A[1]+.5,SAMA,SAMA+.45,JLN,TRK,LRS,Z2[1],Z3[0],Z3[1],Z4[0],BLK,BLK+.75,DPN+.1,DPN+.9,Z5[0],DUR+1],[.62,.62,.66,1.62,1.66,2.1,4.6,5.75,6.02,6.12,6.3,6.4,6.5,6.56,7.0,7.06,7.3,7.5]);F_=np.convolve(np.pad(F_,20,'edge'),np.hanning(41)/np.hanning(41).sum(),'valid')
