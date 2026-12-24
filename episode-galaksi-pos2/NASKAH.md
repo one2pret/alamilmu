@@ -1,6 +1,6 @@
 # Naskah final: Seri Gerak Galaksi, Pos 2
 
-**Status: DISETUJUI pemilik (24 Des 2026, 12.57 WIB). Menunggu rekaman Muse, lihat `BRIEF-REKAM-UNTUK-MUSE.md`.** Suara: Brave. Perkiraan 45-48 detik.
+**Status: DISETUJUI pemilik (24 Des 2026, 12.57 WIB). Rekaman Muse masuk 24 Des 2026, lihat bagian Rekaman.** Suara: Brave. Perkiraan 45-48 detik.
 Judul: **Kita Tidak Pernah Kembali**
 
 | # | Narasi | Label layar |
@@ -20,4 +20,19 @@ Label tetap: `SIMULASI • UKURAN BENDA TIDAK BERSKALA • SUMBER: NASA`.
 
 ## Rekaman
 
-Diisi Muse: panjang total dan waktu mulai-selesai adegan 1-6.
+Direkam Muse 24 Des 2026, suara Brave, teks persis naskah di atas, tanpa musik/SFX.
+Berkas: `galaksi-pos2-narasi-brave.wav` (PCM 48 kHz mono, 4.053.164 byte) dan `galaksi-pos2-narasi-brave.mp3` (192 kbps, 1.014.957 byte).
+Panjang total terukur: **42,22 detik** (perkiraan brief 45-48 detik; tidak dipercepat/dipotong). Jeda antaradegan 0,5 detik; jeda jelas 0,8 detik setelah "seperti pegas" dan sebelum "Jadinya hampir garis lurus".
+
+| Adegan | Mulai | Selesai |
+|---|---|---|
+| 1 | 0,00 | 4,00 |
+| 2 | 4,50 | 9,18 |
+| 3 | 9,68 | 16,00 |
+| 4 | 16,50 | 28,78 |
+| 5 | 29,28 | 35,12 |
+| 6 | 35,62 | 42,22 |
+
+Rincian adegan 4: "Bukan lilitan rapat seperti pegas." 16,50-19,14; "Dalam setahun... tiga ratus juta." 19,94-25,94; "Jadinya hampir garis lurus." 26,74-28,78.
+
+Cek: transkrip Whisper (model tiny) cocok kata per kata dengan naskah; salah dengar model pada "tujuh miliar" (terbaca angka lain) dan "terentang" adalah artefak model kecil, bukan bukti salah ucap. Pelafalan "terentang", "lilitan", "miliar" **UNVERIFIED** sampai didengar pemilik. Tidak ada kata terpotong di awal/akhir (cek silence-detect). Publikasi tetap HOLD.
