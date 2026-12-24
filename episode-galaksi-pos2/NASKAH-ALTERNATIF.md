@@ -1,7 +1,7 @@
 # Naskah alternatif: Seri Gerak Galaksi, Pos 2
 
 24 Desember 2026, atas permintaan pemilik: versi yang membuat penonton penasaran dan merasa "ini aku banget".
-**Status: MENUNGGU PILIHAN PEMILIK. Jangan direkam dulu.** Versi 1 di `NASKAH.md` tetap berlaku dan rekamannya sudah ada.
+**Status (24 Des 2026, 14.55 WIB): pemilik memilih VERSI 2 untuk 31 Desember**, lihat `v2-jalan-di-tempat/`. **Versi 4 juga diinginkan, dikerjakan sesudahnya; jangan direkam dulu.** Versi 1 (sudah direkam) menjadi cadangan. Versi 3 disimpan.
 
 Pola dari `analisis-referensi/bacalangit-24des.md` yang dipakai: pertanyaan pengandaian, label status yang berganti per adegan, batas simulasi disebut di dalam video, dan penutup yang bisa dijawab penonton. Topik, kalimat, dan gambarnya milik kita sendiri.
 
