@@ -1,6 +1,6 @@
-# Naskah usulan: Seri Gerak Galaksi, Pos 2
+# Naskah final: Seri Gerak Galaksi, Pos 2
 
-**Status: MENUNGGU PERSETUJUAN PEMILIK. Jangan direkam dulu.** Suara: Brave. Perkiraan 45-48 detik.
+**Status: DISETUJUI pemilik (24 Des 2026, 12.57 WIB). Menunggu rekaman Muse, lihat `BRIEF-REKAM-UNTUK-MUSE.md`.** Suara: Brave. Perkiraan 45-48 detik.
 Judul: **Kita Tidak Pernah Kembali**
 
 | # | Narasi | Label layar |
@@ -17,3 +17,7 @@ Label tetap: `SIMULASI • UKURAN BENDA TIDAK BERSKALA • SUMBER: NASA`.
 **Caption (kalau tayang 31 Desember):** "Malam ini kita ganti tahun, sekitar tujuh miliar kilometer dari tempat ganti tahun kemarin. Hitung umurmu × 7 miliar. Berapa jauh perjalananmu?"
 
 **Jembatan Pos 3 jangan masuk narasi.** Cukup di caption.
+
+## Rekaman
+
+Diisi Muse: panjang total dan waktu mulai-selesai adegan 1-6.
