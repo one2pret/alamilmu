@@ -1,7 +1,7 @@
 # Unggah: Heliosfer
 
 Video: `heliosfer-render-claude-v1.mp4` (42 dtk). Sampul: `panduan-render/kit/contoh-heliosfer/sampul.png`.
-Usulan tayang: Kamis 24 Des 2026, ±18.30 WIB. Status: menunggu pemilik menonton ulang dan mengunggah. Label konten AI: ON.
+Usulan tayang: Kamis 24 Des 2026, ±18.30 WIB. Status: DISETUJUI pemilik untuk diunggah (24 Des 2026, 11.27 WIB). Label konten AI: ON.
 
 ```
 Kamu sedang tinggal di dalam gelembung raksasa. 🫧
