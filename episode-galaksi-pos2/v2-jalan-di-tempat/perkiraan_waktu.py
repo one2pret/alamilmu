@@ -16,5 +16,5 @@ for i,s in enumerate(S):
 dur=round(t-.5+1.3,1)
 json.dump(K,open(D+'/kata.json','w'))
 w=lambda a,k,n=0:[q[2] for q in K if q[0]==a-1 and q[1].strip('.,?')==k][n]
-sfx=[['whoosh',ad[0]['selesai']-.2,1.2,.5],['klik',w(2,'sama'),76,.3,.16],['whoosh',w(3,'terentang')-.1,1.9,.6],['whoosh',ad[2]['selesai'],1.1,.4],['klik',w(4,'enam'),81,.6,.16],['whoosh',w(4,'Dalam')-.25,1.1,.5],['dentum',w(4,'tujuh'),.5],['klik',w(5,'belakang'),69,.3,.14],['klik',w(5,'depan'),76,.7,.14],['whoosh',ad[4]['selesai']-.1,1.2,.5],['dentum',w(6,'Tahun'),.4]]
+sfx=[['whoosh',w(3,'mengelilingi')-.1,1.2,.6],['dentum',w(3,'galaksi')+.1,.5],['whoosh',ad[0]['selesai']-.2,1.2,.5],['klik',w(2,'sama'),76,.3,.16],['whoosh',w(3,'terentang')-.1,1.9,.6],['whoosh',ad[2]['selesai'],1.1,.4],['klik',w(4,'enam'),81,.6,.16],['whoosh',w(4,'Dalam')-.25,1.1,.5],['dentum',w(4,'tujuh'),.5],['klik',w(5,'belakang'),69,.3,.14],['klik',w(5,'depan'),76,.7,.14],['whoosh',ad[4]['selesai']-.1,1.2,.5],['dentum',w(6,'Tahun'),.4]]
 json.dump({'nama':'pos2-v2-sampel','narasi':'BELUM ADA','sampel':True,'durasi':dur,'adegan':ad,'sfx':sfx},open(D+'/naskah.json','w'),indent=1,ensure_ascii=False);print(dur,[(q['mulai'],q['selesai']) for q in ad])

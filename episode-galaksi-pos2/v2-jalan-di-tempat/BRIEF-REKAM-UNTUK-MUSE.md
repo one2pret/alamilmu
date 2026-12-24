@@ -18,6 +18,7 @@ Lihat dulu `sampel-720p.mp4` supaya tahu gambarnya.
 - Nada: tenang, seperti bicara ke satu teman. Dua pertanyaan (kalimat pertama dan terakhir) terdengar sebagai pertanyaan.
 - Jeda antaradegan 0,5 detik, kecuali:
   - **1,0 detik** setelah "sekitar tujuh miliar" dan setelah "tetap maju", supaya labelnya sempat dibaca;
+  - **0,9 detik** setelah "dan kamu ikut", supaya gambar Bima Sakti sempat dinikmati;
   - 0,7 detik setelah "enam juta kilometer" dan sebelum "Tahun depan".
 - Perkiraan panjang 41-45 detik. Jangan mempercepat suara.
 
