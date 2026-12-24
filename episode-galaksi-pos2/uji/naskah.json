@@ -1,0 +1,28 @@
+{
+ "narasi": "hening.wav",
+ "nama": "uji-pos2",
+ "durasi": 16.6,
+ "adegan": [
+  {
+   "mulai": 0.2,
+   "selesai": 3.5,
+   "teks": "Dilihat dari Matahari, Bumi berputar di lingkaran yang sama."
+  },
+  {
+   "mulai": 4.0,
+   "selesai": 7.4,
+   "teks": "Tapi Matahari juga berjalan, jadi lingkaran itu terentang."
+  },
+  {
+   "mulai": 7.8,
+   "selesai": 11.4,
+   "teks": "Bukan seperti pegas rapat. Aslinya hampir garis lurus."
+  },
+  {
+   "mulai": 12.0,
+   "selesai": 16.0,
+   "teks": "Setengah tahun kita di belakang Matahari, setengah tahun di depan."
+  }
+ ],
+ "sfx": []
+}
