@@ -17,7 +17,7 @@ Z5=(A[5]-.45,A[5]+.7);DPN6=w(6,'depan')
 GA=(w(3,'mengelilingi')-.1,w(3,'mengelilingi')+.95);GB=(w(3,'Putaran')-.8,w(3,'Putaran')+.2)   # mundur sampai seluruh galaksi terlihat, lalu kembali
 def gz(t):return ease(*GA,t)*(1-ease(*GB,t))
 def maju(t):return 1.25*ease(JLN-.1,JLN+1.1,t) if t<TRK else exp(kunci([(0,0,log(1.25)),(TRK,LRS+.1,log(ASLI))],t))
-_tx=np.linspace(0,DUR+1,4201);F_=np.interp(_tx,[0,Z1[0],A[1]+.5,SAMA,SAMA+.45,JLN,TRK,LRS,Z2[1],Z3[0],Z3[1],Z4[0],BLK,BLK+.75,DPN+.1,DPN+.9,Z5[0],DUR+1],[.62,.62,.66,1.62,1.66,2.1,4.6,5.75,6.02,6.12,6.3,6.4,6.5,6.56,7.0,7.06,7.3,7.5]);F_=np.convolve(np.pad(F_,20,'edge'),np.hanning(41)/np.hanning(41).sum(),'valid')
+_tx=np.linspace(0,DUR+1,4201);F_=np.interp(_tx,[0,Z1[0],A[1]+.5,SAMA,SAMA+.45,JLN,TRK,LRS,Z2[1],Z3[0],Z3[1],Z4[0],BLK,BLK+.75,DPN+.1,DPN+.9,Z5[0],DUR+1],[.62,.62,.66,1.62,1.66,2.1,4.6,5.75,6.02,6.12,6.3,6.4,6.5,6.56,7.0,7.03,7.10,7.3]);F_=np.convolve(np.pad(F_,20,'edge'),np.hanning(41)/np.hanning(41).sum(),'valid')
 def putar(t):return float(np.interp(t,_tx,F_))                     # tahun; .5 = paling belakang, 1 = paling depan
 def skala(t):return exp(-gz(t)*log(118/5))*exp(kunci([(0,0,log(250)),(JLN-.3,JLN+1.1,log(118)),(TRK,LRS+.1,log(17.2)),(*Z2,log(250)),(*Z3,log(17.2)),(*Z4,log(270)),(*Z5,log(250))],t))
 def besar(t):return kunci([(0,0,1),(*Z1,0),(*Z2,1),(*Z3,0),(*Z5,1)],t)   # 1 = Bumi besar dengan orang
@@ -172,3 +172,5 @@ def hamparan(x,t,k):
     label_besar(x,'TAHUN INI KAMU MAJU','±7 MILIAR KM',EMAS,tampil(Z5[1]-.2,w(6,'Tahun',1)-.4,t),76);label_besar(x,'TAHUN DEPAN','MAU SAMPAI DI MANA?',PUTIH,muncul(w(6,'Tahun',1),.35,t),62)
     status(x,t)
     if NS.get('sampel'):teks(x,'SAMPEL  •  SUARA BRAVE MENYUSUL',540,300,26,KORAL,.95,700,rata='c',jarak=2)
+def sampul_gambar(x,t,k):                                             # orang di atas Bumi, sama dengan pembuka
+    b=proyeksi(bumi(np.array(2*pi*putar(t))),k);orang(x,b[0],b[1]-rg(t)+2,pi*.5,1.12,1,.06)
