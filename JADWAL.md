@@ -3,6 +3,7 @@
 | Tanggal | Alam & Ilmu | Yang kurang |
 |---|---|---|
 | Kam 24 Des | Heliosfer | Disetujui pemilik, tinggal diunggah |
-| Kam 31 Des | Galaksi Pos 2 | Naskah disetujui; menunggu narasi Brave (maks. 26 Des), lalu render, sampul, pemilik menonton |
+| Kam 31 Des | Galaksi Pos 2, versi 2 "Jalan di Tempat" | Narasi Brave versi 2 (maks. 26 Des), render final, sampul, pemilik menonton |
+| Januari, tanggal menyusul | Versi 4 "Kalau Matahari Berhenti" | Uji visual, lalu narasi |
 
 Jam: ±18.30 WIB. Status SIAP hanya boleh diberikan pemilik.
