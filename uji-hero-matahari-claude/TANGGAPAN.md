@@ -37,3 +37,6 @@ python3 aud.py
 python3 comp.py 0 600 gambar.mp4
 ffmpeg -i gambar.mp4 -i a.wav -c:v copy -af loudnorm=I=-14:TP=-1.5 -ar 48000 -c:a aac -b:a 192k -shortest hasil.mp4
 ```
+
+## Lanjutan
+Konsep "titik Bumi" dilanjutkan jadi episode proses pembuatan: `episode-matahari-titik-bumi/`. Tulisan "muat di dalam Matahari" di video uji akan diganti menjadi perbandingan volume.
