@@ -27,3 +27,21 @@ Ide: penonton melihat animasinya dibangun langkah demi langkah, dari satu titik 
 - Matahari boleh melewati zona gambar kit, karena ukurannya mengikuti skala. Subtitle diberi latar gelap.
 - Label tetap: UKURAN SESUAI SKALA, JARAK TIDAK. WARNA DAN PERMUKAAN ILUSTRASI.
 - Bintik Matahari dan korona versi uji diperbaiki dulu.
+
+## Ornamen rumus (permintaan pemilik, 25 Des 2026)
+
+Rumus tampil sebagai gerak dan transisi, bukan hiasan acak: semuanya rumus yang benar-benar dipakai atau bisa dihitung ulang. Narasi tidak berubah.
+
+| Adegan | Rumus di layar | Gerak | Transisi ke adegan berikutnya |
+|---|---|---|---|
+| 1 | `? × Bumi = Matahari` | Tanda tanya berdenyut di samping titik Bumi | Tanda tanya pecah menjadi kotak piksel |
+| 2 | `940 px ÷ 109,2 ≈ 8,6 px` | Angka tertulis satu per satu mengikuti garis ukur | Garis ukur melengkung menjadi tepi Matahari |
+| 3 | `terang = 0,56 + 0,44 · μ^0,55` dan `pola = F₂ − F₁` | Rumus melingkar mengikuti tepi Matahari; saat menyentuh permukaan, lapisannya muncul | Huruf rumus terurai menjadi butiran, lalu menjadi Bumi pertama |
+| 4 | `1.392.700 km ÷ 12.756 km ≈ 109` | Penghitung naik bersama barisan Bumi | Angka 109 membesar ke tengah |
+| 5 | `109 × 109 × 109 ≈ 1,3 juta` | Satu baris menjadi bidang, lalu bola | Titik biru menyusut menjadi deretan frame |
+| 6 | `10 detik × 60 FPS = 600 gambar` | Frame berjalan seperti pita film | Kembali ke satu titik Bumi (loop) |
+
+- Satu rumus utama per adegan yang harus terbaca, minimal 1,5 detik diam. Yang lain redup (±20-30%) di latar.
+- Rumus tidak menutupi subtitle, titik Bumi, atau angka utama, dan tetap di atas y 1250.
+- Rumus adegan 3 diambil dari `uji-hero-matahari-claude/sun.c` (penggelapan tepi dan pola sel). Kalau kodenya diubah, rumusnya ikut diubah.
+- Diameter 12.756 km adalah diameter khatulistiwa Bumi.
