@@ -27,7 +27,7 @@ Komentar tersemat: "Berikutnya Bumi dibandingkan dengan apa? Jupiter, Bulan, ata
 
 ## Teaser (pagi, 26 Des 2026)
 
-Video: `teaser/titik-bumi-teaser-10-detik.mp4` (10 dtk). Saran: TikTok sebagai unggahan biasa; Instagram dan Facebook di Story. Hanya diunggah kalau v3 jadi tayang malamnya, karena teaser menjanjikan jawaban.
+Video: `teaser/titik-bumi-teaser-10-detik.mp4` (10 dtk). Sampul: `teaser/sampul.png`. Saran: TikTok sebagai unggahan biasa; Instagram dan Facebook di Story. Hanya diunggah kalau v3 jadi tayang malamnya, karena teaser menjanjikan jawaban.
 
 ```
 Titik kecil itu Bumi. Butuh berapa Bumi berjajar untuk menyamai lebar Matahari? 🌍☀️
