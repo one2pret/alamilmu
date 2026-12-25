@@ -20,7 +20,7 @@ Lihat dulu `uji-hero-matahari-claude/uji-hero-matahari-claude.mp4` untuk gambara
   - 1,5 detik setelah "satu per satu", untuk Bumi berjajar dan angka naik;
   - 1,0 detik setelah "berapa Bumi?" (adegan 1) dan setelah "satu koma tiga juta Bumi";
   - 0,7 detik sebelum "Jadi, tebakanmu".
-- Perkiraan panjang 50-58 detik. Jangan mempercepat suara. Kalau lebih dari 60 detik, laporkan dulu.
+- Perkiraan panjang 46-54 detik. Jangan mempercepat suara. Kalau lebih dari 60 detik, laporkan dulu.
 
 ## Cek dan kirim ke folder ini
 
