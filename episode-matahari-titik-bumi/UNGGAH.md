@@ -1,9 +1,9 @@
 # Unggah: Titik Ini Bumi
 
-> **Jangan unggah v2.** Narasi direvisi pemilik; tunggu render v3.
+> Unggah **v3**. Jangan unggah v1, v2, atau video uji di `uji-hero-matahari-claude/`.
 
-Video (akan diganti v3): `titik-bumi-render-claude-v2.mp4` (75,6 dtk). Sampul: `sampul/sampul.png`.
-Usulan tayang: Kamis 7 Jan 2027, ±18.30 WIB. Status: **HOLD**, menunggu persetujuan pemilik. Label konten AI: ON.
+Video: `titik-bumi-render-claude-v3.mp4` (89 dtk). Sampul: `sampul/sampul.png`.
+Tayang: Sabtu 26 Des 2026, ±18.30 WIB, di TikTok, Instagram (Reels), dan Facebook (Reels). Status: **disetujui pemilik 26 Des**, belum diunggah. Label konten AI: ON.
 
 ```
 Titik kecil itu Bumi. Ukurannya sesuai skala. 🌍☀️
@@ -24,3 +24,13 @@ Sumber angka: NASA, UCAR. Ukuran sesuai skala, jarak tidak. Warna dan permukaan 
 ```
 
 Komentar tersemat: "Berikutnya Bumi dibandingkan dengan apa? Jupiter, Bulan, atau lubang hitam?"
+
+## Teaser (pagi, 26 Des 2026)
+
+Video: `teaser/titik-bumi-teaser-10-detik.mp4` (10 dtk). Saran: TikTok sebagai unggahan biasa; Instagram dan Facebook di Story. Hanya diunggah kalau v3 jadi tayang malamnya, karena teaser menjanjikan jawaban.
+
+```
+Titik kecil itu Bumi. Butuh berapa Bumi berjajar untuk menyamai lebar Matahari? 🌍☀️
+Tulis tebakanmu sebelum jawabannya keluar malam ini.
+#AlamDanIlmu #Matahari #Bumi #Astronomi
+```

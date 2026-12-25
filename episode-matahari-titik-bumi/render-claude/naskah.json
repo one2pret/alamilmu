@@ -1,335 +1,335 @@
 {
- "nama": "titik-bumi-render-claude-v2",
- "narasi": "../titik-bumi-narasi-sampel2.wav",
- "durasi": 75.6,
+ "nama": "titik-bumi-render-claude-v3",
+ "narasi": "../titik-bumi-narasi-v3-sampel2.wav",
+ "durasi": 89.0,
  "adegan": [
   {
    "mulai": 0,
-   "selesai": 5.36,
-   "teks": "Titik kecil ini Bumi. Menurutmu, lebar Matahari sama dengan berapa Bumi?"
+   "selesai": 5.64,
+   "teks": "Titik kecil ini adalah Bumi. Menurutmu, lebar Matahari itu berapa kalinya Bumi?"
   },
   {
-   "mulai": 6.36,
-   "selesai": 13.7,
-   "teks": "Seratus sembilan. Kalau isinya, Matahari setara satu koma tiga juta Bumi."
+   "mulai": 6.64,
+   "selesai": 15.38,
+   "teks": "Jawabannya, seratus sembilan. Jadi kalau dihitung isinya, Matahari setara satu koma tiga juta Bumi."
   },
   {
-   "mulai": 15.7,
-   "selesai": 19.74,
-   "teks": "Matahari di layar ini bukan foto. Begini cara membuatnya."
+   "mulai": 17.38,
+   "selesai": 23.46,
+   "teks": "Nah, Matahari di layar ini bukan foto. Kamu mau tahu cara buatnya? Begini caranya."
   },
   {
-   "mulai": 21.24,
-   "selesai": 33.36,
-   "teks": "Pertama, skala. Lebar Bumi di sini cuma sekitar sembilan piksel, yaitu titik-titik kecil penyusun gambar. Kalikan seratus sembilan, dan kita dapat lebar Matahari."
+   "mulai": 24.96,
+   "selesai": 38.72,
+   "teks": "Kita mulai dari ukurannya dulu. Di layar ini, lebar Bumi cuma sekitar sembilan piksel. Piksel itu titik-titik kecil yang menyusun gambar. Tinggal dikali seratus sembilan, ketemu deh lebar Mataharinya."
   },
   {
-   "mulai": 36.36,
-   "selesai": 47.28,
-   "teks": "Kedua, pola. Kode menyebar ribuan titik acak, lalu menggambar batas di antaranya. Istilahnya, tekstur prosedural: gambar yang dibuat dari rumus."
+   "mulai": 41.72,
+   "selesai": 54.36,
+   "teks": "Habis itu, permukaannya. Kita sebar ribuan titik acak pakai kode, terus kita tarik garis batas di antaranya. Ini namanya tekstur prosedural, gambar yang dibuat pakai rumus."
   },
   {
-   "mulai": 49.78,
-   "selesai": 56.58,
-   "teks": "Ketiga, cahaya. Bagian tengah dibuat terang, tepinya lebih gelap. Matahari asli juga terlihat begitu."
+   "mulai": 56.86,
+   "selesai": 66.66,
+   "teks": "Tapi kalau cuma begitu, Mataharinya masih kelihatan datar. Makanya bagian tengah dibuat lebih terang, dan pinggirnya lebih gelap. Matahari yang asli juga kelihatan begitu."
   },
   {
-   "mulai": 58.08,
-   "selesai": 68.14,
-   "teks": "Terakhir, gerak. Satu detik butuh enam puluh gambar. Istilahnya, enam puluh efpees. Sepuluh detik saja sudah enam ratus gambar."
+   "mulai": 68.16,
+   "selesai": 79.7,
+   "teks": "Terakhir, kita buat bergerak. Satu detik saja butuh enam puluh gambar. Orang menyebutnya enam puluh efpees. Kalau sepuluh detik, ya enam ratus gambar."
   },
   {
-   "mulai": 69.14,
-   "selesai": 74.26,
-   "teks": "Sekarang, lihat lagi titik kecil tadi. Berikutnya, mau kita bandingkan dengan apa?"
+   "mulai": 80.7,
+   "selesai": 87.62,
+   "teks": "Sekarang, coba lihat lagi titik kecil yang tadi. Kita semua tinggal di situ. Kecil banget, ya?"
   }
  ],
  "sfx": [
   [
    "dentum",
-   0,
+   0.0,
    0.4
   ],
   [
    "klik",
-   2.75,
+   3.0,
    69,
    0.5,
    0.14
   ],
   [
    "naik",
-   6.4,
-   2.3,
+   6.75,
+   2.45,
    52,
    69,
    0.05
   ],
   [
    "klik",
-   8.75,
+   9.29,
    76,
    0.5,
    0.16
   ],
   [
    "whoosh",
-   9.5,
-   2.8,
+   10.58,
+   3.61,
    0.35
   ],
   [
    "dentum",
-   11.6,
+   13.4,
    0.55
   ],
   [
    "whoosh",
-   18.1,
-   1.3,
+   22.02,
+   1.26,
    0.35
   ],
   [
    "whoosh",
-   19.05,
-   1.3,
+   22.96,
+   1.18,
    0.35
   ],
   [
    "whoosh",
-   20.0,
-   1.3,
+   23.82,
+   1.23,
    0.35
   ],
   [
    "klik",
-   21.2,
+   24.9,
    81,
    0.2,
    0.14
   ],
   [
    "whoosh",
-   22.6,
-   2.2,
+   27.0,
+   2.72,
    0.3
   ],
   [
    "klik",
-   24.75,
+   29.66,
    72,
    0.5,
    0.14
   ],
   [
    "whoosh",
-   28.5,
-   1.3,
+   34.51,
+   1.42,
    0.25
   ],
   [
    "naik",
-   30.0,
-   2.2,
+   36.1,
+   2.3,
    50,
    62,
    0.045
   ],
   [
    "klik",
-   32.2,
+   38.4,
    74,
    0.5,
    0.14
   ],
   [
    "whoosh",
-   34.4,
-   1.8,
+   40.5,
+   1.59,
    0.35
   ],
   [
    "dentum",
-   36.1,
+   42.0,
    0.4
   ],
   [
    "klik",
-   38.1,
+   44.11,
    72,
    0.2,
    0.07
   ],
   [
    "klik",
-   38.27,
+   44.29,
    81,
    0.6200000000000001,
    0.07
   ],
   [
    "klik",
-   38.440000000000005,
+   44.46,
    76,
    0.44,
    0.07
   ],
   [
    "klik",
-   38.61,
+   44.64,
    84,
    0.26,
    0.07
   ],
   [
    "klik",
-   38.78,
+   44.82,
    79,
    0.6799999999999999,
    0.07
   ],
   [
    "klik",
-   38.95,
+   45.0,
    72,
    0.5,
    0.07
   ],
   [
    "klik",
-   39.120000000000005,
+   45.18,
    81,
    0.32,
    0.07
   ],
   [
    "klik",
-   39.29,
+   45.36,
    76,
    0.74,
    0.07
   ],
   [
    "klik",
-   39.46,
+   45.54,
    84,
    0.56,
    0.07
   ],
   [
    "klik",
-   39.63,
+   45.72,
    79,
    0.38,
    0.07
   ],
   [
    "klik",
-   39.800000000000004,
+   45.9,
    72,
    0.2,
    0.07
   ],
   [
    "naik",
-   40.2,
-   2,
+   47.01,
+   2.45,
    45,
    57,
    0.045
   ],
   [
    "klik",
-   42.95,
+   50.65,
    69,
    0.5,
    0.12
   ],
   [
    "whoosh",
-   44.3,
-   2,
+   52.2,
+   1.91,
    0.25
   ],
   [
    "whoosh",
-   47.3,
-   2.2,
+   54.9,
+   2.0,
    0.4
   ],
   [
    "dentum",
-   51.5,
+   61.2,
    0.4
   ],
   [
    "whoosh",
-   55.8,
-   2.2,
+   65.7,
+   2.34,
    0.4
   ],
   [
    "whoosh",
-   59.4,
-   1.1,
+   69.25,
+   1.24,
    0.35
   ],
   [
    "naik",
-   60.3,
-   1.0,
+   70.19,
+   1.81,
    57,
    69,
    0.045
   ],
   [
    "klik",
-   61.3,
+   72.0,
    76,
    0.5,
    0.15
   ],
   [
    "dentum",
-   62.7,
+   73.7,
    0.5
   ],
   [
    "klik",
-   64.95,
+   76.26,
    72,
    0.5,
    0.14
   ],
   [
    "whoosh",
-   68.0,
-   1.2,
+   79.72,
+   1.17,
    0.35
   ],
   [
    "klik",
-   69.2,
+   80.89,
    81,
    0.2,
    0.14
   ],
   [
    "whoosh",
-   74.4,
-   1.0,
+   87.64,
+   1.16,
    0.2
   ],
   [
    "klik",
-   42.1,
+   49.28,
    69,
    0.35,
    0.13
   ],
   [
    "klik",
-   42.55,
+   50.06,
    72,
    0.65,
    0.13

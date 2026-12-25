@@ -1,1 +1,1 @@
-cd "$(dirname "$0")"; mkdir -p seg; seq 0 252 4535 | xargs -P2 -I{} sh -c 'n={}; e=$((n+252)); [ $e -gt 4536 ] && e=4536; python3 film.py render $n $e seg/$(printf %05d $n).tmp.mp4 && mv seg/$(printf %05d $n).tmp.mp4 seg/$(printf %05d $n).mp4'; touch selesai
+cd "$(dirname "$0")"; mkdir -p seg; seq 0 240 5339 | xargs -P2 -I{} sh -c 'n={}; e=$((n+240)); [ $e -gt 5340 ] && e=5340; o=seg/$(printf %05d $n); python3 film.py render $n $e $o.tmp.mp4 && mv $o.tmp.mp4 $o.mp4'; touch selesai

@@ -50,3 +50,16 @@ Terukur: 75,60 detik, 1080x1920, 60 FPS, 40,0 MB, -15,5 LUFS, puncak -1,4 dBFS, 
 Sampul: `sampul/sampul.png`, ukuran Bumi 15,5 px terhadap Matahari 1.692 px (sesuai skala). Caption: `UNGGAH.md`.
 
 Belum dicek: pengucapan dan keseimbangan musik (pemilik).
+
+---
+
+# v3 (26 Des 2026): narasi baru
+
+`titik-bumi-render-claude-v3.mp4`, narasi `titik-bumi-narasi-v3-sampel2.wav`. Disetujui pemilik 26 Des.
+
+- 89,00 detik, 1080x1920, 60 FPS, 41,6 MB, -15,5 LUFS, puncak -1,5 dBFS, geseran narasi 0,0 ms; 158 kata terselaraskan.
+- Semua gerak dipetakan ulang ke waktu kata (`PETA` di `film.py`). Hitam/beku 21 kejadian, jeda baca yang disengaja.
+- Adegan 8: Matahari meredup pada "Kita semua tinggal di situ".
+- Titik contoh F1/F2 dipilih ulang; selisih jarak di layar terhadap nilai kode sekitar 1-2%.
+
+Teaser: 10,00 detik, 12,0 MB, -15,5 LUFS. Hitungan berhenti di 46 supaya jawaban tidak bocor. Kode `render-claude/teaser.py` (butuh `film.py`; rakit suara dari `teaser/naskah.json` dengan potongan narasi v3 detik 0-5,9 sebagai `narasi.wav`).

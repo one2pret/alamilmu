@@ -5,7 +5,11 @@ import random
 from gerak import *
 from gerak import spr as spr0
 from PIL import Image,ImageDraw
-DUR=75.6;NF=int(round(DUR*60))
+DUR=75.6;NF=int(round(89.0*60))
+# Peta waktu: detik gerak di v2 -> detik kata di narasi v3
+PETA=[(0,0),(2.7,2.95),(5.9,6.2),(6.4,6.75),(8.7,9.2),(9.35,10.4),(9.6,10.7),(10.9,12.2),(11.6,13.4),(12.4,14.3),(15.1,17.0),(15.7,17.6),(18.2,22.2),(21.2,24.9),(21.24,24.96),(22.6,27.0),(24.7,29.6),(28.3,33.95),(28.55,34.65),(29.3,35.5),(30.0,36.1),(32.2,38.4),(34.2,40.3),(34.5,40.6),(36.1,42.0),(36.8,42.6),(37.0,42.8),(38.0,44.0),(39.8,45.9),(40.1,46.9),(41.7,48.7),(42.0,49.1),(42.45,49.9),(42.9,50.6),(43.8,51.5),(44.3,52.2),(46.6,54.4),(47.3,54.9),(49.5,56.9),(49.8,57.15),(51.5,61.2),(52.7,62.5),(52.9,63.0),(54.6,64.7),(55.8,65.7),(56.4,66.4),(57.8,67.8),(58.1,68.16),(59.4,69.25),(60.4,70.3),(61.3,72.0),(62.3,72.9),(62.7,73.7),(64.9,76.2),(67.7,79.5),(68.1,79.8),(69.1,80.75),(69.5,81.3),(71.6,83.4),(71.9,83.8),(74.7,88.1),(75.6,89.0)]
+from scipy.interpolate import PchipInterpolator
+ND=89.0;LAMA=PchipInterpolator([b for a,b in PETA],[a for a,b in PETA]);CLK=0.0;SURF=0.0
 lib=ctypes.CDLL('./mat.so');FP=ctypes.POINTER(ctypes.c_float)
 def matahari(**k):
     d=dict(t=0,zoom=1,F1=-9,F2=-9,F3=-9,cor=1,rad=2,app=1,Fw=9,lim=1,bri=1,da=1);d.update(k)
@@ -18,48 +22,52 @@ def hantu(f,t):      # Matahari redup sebagai konteks adegan 4 (ulasan Muse)
     return cv2.add(f,cv2.convertScaleAbs(SUNG(),alpha=g)) if g>.002 else f
 @lru_cache(None)
 def SUNG():return matahari(t=21)
+GESER=41.5         # fase permukaan digeser saat layar kosong supaya bintik tetap di sisi depan
+F0,F1_,F2_=48.7-GESER,52.1-GESER,57.0-GESER
 def ts(t):           # permukaan berhenti saat F1/F2 dijelaskan, lalu menyusul
-    if t<41.7 or t>47.3:return t
-    if t<44.2:return 41.7
-    u=(t-44.2)/3.1;d=5.6;m=3.1   # Hermite: mulai diam, akhir kecepatan 1
-    return 41.7+d*(3*u*u-2*u**3)+m*(u**3-u*u)
+    if t<F0 or t>F2_:return t
+    if t<F1_:return F0
+    h=F2_-F1_;u=(t-F1_)/h;d=F2_-F0
+    return F0+d*(3*u*u-2*u**3)+h*(u**3-u*u)
 ZB=16.0
 def latar(t):
     if t<21.3:
-        return matahari(t=t,F1=sw(t,18.2,1.1),F2=sw(t,19.15,1.1),F3=sw(t,20.1,1.1),cor=1-e((t-18.3)/1.1))
+        return matahari(t=SURF,F1=sw(t,18.2,1.1),F2=sw(t,19.15,1.1),F3=sw(t,20.1,1.1),cor=1-e((t-18.3)/1.1))
     if t<35.8:return hantu(BG.copy(),t)
     if t<58.1+1.4:
         z=math.exp((math.log(3.2)*e((t-37.0)/1.7)+math.log(ZB/3.2)*e((t-40.1)/1.6))*(1-e((t-44.3)/2.3)))
         app=1.02*e((t-38.0)/1.8) if t>38 else 0
         rad=.17+1.15*e((t-40.1)/1.6)
-        f=matahari(t=ts(t),zoom=z,da=e((t-35.8)/.9),app=app,rad=rad if t<41.7 else 2,Fw=sw(t,47.3,2.2),
+        f=matahari(t=ts(SURF),zoom=z,da=e((t-35.8)/.9),app=app,rad=rad if t<41.7 else 2,Fw=sw(t,47.3,2.2),
             lim=e((t-52.9)/1.7),bri=.86+.14*e((t-51.5)/1.2),cor=e((t-55.8)/2.0))
         return hantu(f,t) if t<37 else f
     if t<60.45 or t>68.05:
-        f=matahari(t=t)
-        b=e((t-(DUR-.9))/.9)
-        if b>0:f=cv2.addWeighted(matahari(t=t-DUR),b,f,1-b,0)
+        f=matahari(t=SURF)
+        b=e((CLK-(ND-.9))/.9)
+        if b>0:f=cv2.addWeighted(matahari(t=CLK-ND),b,f,1-b,0)
         return f
     return None
 # subtitle dari waktu kata
 K=json.load(open('kata_al.json'));CH=[]
-PAKSA={i for i,(q,w,a,b) in enumerate(K) if (w,round(a)) in {('satu',12),('sama',4),('cuma',24),('penyusun',27),('sudah',66),('lihat',70),('mau',73)}}
-assert len(PAKSA)==7
+POTONG={('satu',13),('lebar',2),('berapa',4),('Matahari',17),('sekitar',29),('yang',32),('pakai',45),('di',48),('dibuat',61),('kelihatan',65),('enam',71),('titik',82)}
+PAKSA={i for i,(q,w,a,b) in enumerate(K) if (w,int(a)) in POTONG}
+assert len(PAKSA)==len(POTONG)
 def flush(c):
     if c:CH.append(c)
 cur=[]
 for i,(s,w,a,b) in enumerate(K):
     w=w.replace('efpees.','FPS.')
-    if cur and (i in PAKSA or cur[0][3]!=s or len(' '.join(x[0] for x in cur)+' '+w)>36 or cur[-1][0][-1] in '.?:' or (cur[-1][0][-1]==',' and len(cur)>1)):flush(cur);cur=[]
+    if cur and w!='ya?' and (i in PAKSA or cur[0][3]!=s or len(' '.join(x[0] for x in cur)+' '+w)>36 or cur[-1][0][-1] in '.?:' or (cur[-1][0][-1]==',' and len(cur)>1)):flush(cur);cur=[]
     cur.append((w,a,b,s))
 flush(cur)
-CH=[(c[0][1],c[-1][2],' '.join(x[0] for x in c),[x[1] for x in c]) for c in CH]
+CH=[(c[0][1],c[-1][2],' '.join(x[0] for x in c),[x[1] for x in c],c[0][3]) for c in CH]
 def subs(fr,t):
-    for i,(a,b,s,ws) in enumerate(CH):
+    t=CLK
+    for i,(a,b,s,ws,sg) in enumerate(CH):
         nx=CH[i+1][0] if i+1<len(CH) else 99
         end=min(b+.35,nx)
         if a<=t<end:
-            h=max(0,sum(t>=w for w in ws)-1);y=462 if 49.7<t<57.9 else 396
+            h=max(0,sum(t>=w for w in ws)-1);y=462 if sg==9 else 396
             blit(fr,spr(s,44 if len(s)<32 else 40,WHITE,bg=215,hot=h),CX,y,min(1,(t-a+.1)/.1,(end-t)/.1 if nx-end>.05 else 1))
 def src(fr,s,a):blit(fr,spr(s,26,(225,230,240),bg=190,name='Medium'),CX,1222,a)
 @lru_cache(None)
@@ -85,9 +93,9 @@ while len(pts)<6000:
     if sum(v*v for v in p)<.97:pts.append(p)
 PT=np.array(pts)
 @lru_cache(None)
-def thumbs():return [cv2.resize(matahari(t=60+i*1.7)[300:1300,40:1040],(250,250),interpolation=cv2.INTER_AREA) for i in range(9)]
+def thumbs():return [cv2.resize(matahari(t=25+i*1.7)[300:1300,40:1040],(250,250),interpolation=cv2.INTER_AREA) for i in range(9)]
 def pita(fr,t,a):
-    o=fr.copy();y0,y1=490,850;o[y0:y1]=(16,18,30);off=(t-60.4)*270*8/7.6+1e-6
+    o=fr.copy();y0,y1=490,850;o[y0:y1]=(16,18,30);off=min(max((CLK-70.3)/9.42,0),1)*270*10+1e-6
     for x in np.arange(-(off%54)-54,W+54,54):
         for y in(504,814):cv2.rectangle(o,(int(x),y),(int(x)+30,y+22),(84,94,120),-1,cv2.LINE_AA)
     th=thumbs();n=int(off//270)
@@ -106,11 +114,11 @@ def penanda(fr,t,mk,pulse):
     patch(fr,EX,EY,1,0) if mk>.5 else None
     ell(fr,EX,EY,30,30,WHITE,3,mk);blit(fr,spr('BUMI',34,WHITE),EX,EY-56,mk)
     if pulse:
-        z=(t%1.2)/1.2;ell(fr,EX,EY,30+50*z,30+50*z,BLUE,4,mk*(1-z)*.9)
+        z=(CLK%1.2)/1.2;ell(fr,EX,EY,30+50*z,30+50*z,BLUE,4,mk*(1-z)*.9)
 SK='UKURAN SESUAI SKALA • JARAK TIDAK • WARNA ILUSTRASI'
 @lru_cache(None)
 def contoh_jarak():  # cari satu titik contoh yang dua benih terdekatnya benar-benar terlihat di permukaan
-    p=np.zeros(12,np.float32);p[0]=41.7;p[1]=ZB;a=[np.empty((H,W),np.float32) for _ in range(3)]
+    p=np.zeros(12,np.float32);p[0]=F0;p[1]=ZB;a=[np.empty((H,W),np.float32) for _ in range(3)]
     lib.peta(p.ctypes.data_as(FP),*[q.ctypes.data_as(FP) for q in a]);f1,f2,idd=a;px=R*ZB/34
     y0,y1,x0,x1=480,1010,90,990;S={}
     for i in np.unique(idd[y0:y1,x0:x1]):
@@ -126,7 +134,7 @@ def contoh_jarak():  # cari satu titik contoh yang dua benih terdekatnya benar-b
             d1,d2=q[0][0],q[1][0]
             er=abs(d1/px-f1[y,x])+abs(d2/px-f2[y,x])
             A=S[i];B=S[q[1][1]];co=((A[0]-x)*(B[0]-x)+(A[1]-y)*(B[1]-y))/(d1*d2+1e-6)
-            if d1<.3*px or d2<d1*1.3 or co>0:continue
+            if max(A[1],B[1])>900 or min(A[1],B[1])<540 or d1<.3*px or d2<d1*1.3 or co>0:continue
             c=er+.0004*math.hypot(x-540,y-750)
             if best is None or c<best[0]:best=(c,er,(x,y),A,B,d1/px,d2/px,float(f1[y,x]),float(f2[y,x]))
     return best
@@ -145,9 +153,14 @@ def jarak(fr,t):
     for s,Q,col,st in(('F_{1}',A,BLUE,42.1),('F_{2}',B,GOLD,42.55)):
         dx,dy=Q[0]-C0[0],Q[1]-C0[1];l=math.hypot(dx,dy);blit(o,rumus(s,40,col),Q[0]+dx/l*88,Q[1]+dy/l*70,e((t-st)/.3))
     cv2.addWeighted(o,a,fr,1-a,0,fr)
-def bingkai(t):
+def bingkai(n):
+    global CLK,SURF
+    CLK=n;SURF=n if n<30 else n-GESER;return gambar(float(LAMA(min(n,ND))))
+def gambar(t):
     fr=latar(t)
     if fr is None:fr=BG.copy()
+    rd=win(CLK,83.6,87.3,.8)      # Matahari meredup, titik Bumi menonjol
+    if rd>0:fr=cv2.convertScaleAbs(fr,alpha=1-.6*rd)
     # 1-3
     if t<21.3 or t>=68:
         dm=win(t,9.3,15.2,.6)
