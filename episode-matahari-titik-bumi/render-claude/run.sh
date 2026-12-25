@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; mkdir -p seg; seq 0 252 4535 | xargs -P2 -I{} sh -c 'n={}; e=$((n+252)); [ $e -gt 4536 ] && e=4536; python3 film.py render $n $e seg/$(printf %05d $n).tmp.mp4 && mv seg/$(printf %05d $n).tmp.mp4 seg/$(printf %05d $n).mp4'; touch selesai

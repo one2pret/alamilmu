@@ -1,0 +1,324 @@
+{
+ "nama": "titik-bumi-render-claude-v1",
+ "narasi": "../titik-bumi-narasi-sampel2.wav",
+ "durasi": 75.6,
+ "adegan": [
+  {
+   "mulai": 0,
+   "selesai": 5.36,
+   "teks": "Titik kecil ini Bumi. Menurutmu, lebar Matahari sama dengan berapa Bumi?"
+  },
+  {
+   "mulai": 6.36,
+   "selesai": 13.7,
+   "teks": "Seratus sembilan. Kalau isinya, Matahari setara satu koma tiga juta Bumi."
+  },
+  {
+   "mulai": 15.7,
+   "selesai": 19.74,
+   "teks": "Matahari di layar ini bukan foto. Begini cara membuatnya."
+  },
+  {
+   "mulai": 21.24,
+   "selesai": 33.36,
+   "teks": "Pertama, skala. Lebar Bumi di sini cuma sekitar sembilan piksel, yaitu titik-titik kecil penyusun gambar. Kalikan seratus sembilan, dan kita dapat lebar Matahari."
+  },
+  {
+   "mulai": 36.36,
+   "selesai": 47.28,
+   "teks": "Kedua, pola. Kode menyebar ribuan titik acak, lalu menggambar batas di antaranya. Istilahnya, tekstur prosedural: gambar yang dibuat dari rumus."
+  },
+  {
+   "mulai": 49.78,
+   "selesai": 56.58,
+   "teks": "Ketiga, cahaya. Bagian tengah dibuat terang, tepinya lebih gelap. Matahari asli juga terlihat begitu."
+  },
+  {
+   "mulai": 58.08,
+   "selesai": 68.14,
+   "teks": "Terakhir, gerak. Satu detik butuh enam puluh gambar. Istilahnya, enam puluh efpees. Sepuluh detik saja sudah enam ratus gambar."
+  },
+  {
+   "mulai": 69.14,
+   "selesai": 74.26,
+   "teks": "Sekarang, lihat lagi titik kecil tadi. Berikutnya, mau kita bandingkan dengan apa?"
+  }
+ ],
+ "sfx": [
+  [
+   "dentum",
+   0,
+   0.4
+  ],
+  [
+   "klik",
+   2.75,
+   69,
+   0.5,
+   0.14
+  ],
+  [
+   "naik",
+   6.4,
+   2.3,
+   52,
+   69,
+   0.05
+  ],
+  [
+   "klik",
+   8.75,
+   76,
+   0.5,
+   0.16
+  ],
+  [
+   "whoosh",
+   9.5,
+   2.8,
+   0.35
+  ],
+  [
+   "dentum",
+   11.6,
+   0.55
+  ],
+  [
+   "whoosh",
+   18.1,
+   1.3,
+   0.35
+  ],
+  [
+   "whoosh",
+   19.05,
+   1.3,
+   0.35
+  ],
+  [
+   "whoosh",
+   20.0,
+   1.3,
+   0.35
+  ],
+  [
+   "klik",
+   21.2,
+   81,
+   0.2,
+   0.14
+  ],
+  [
+   "whoosh",
+   22.6,
+   2.2,
+   0.3
+  ],
+  [
+   "klik",
+   24.75,
+   72,
+   0.5,
+   0.14
+  ],
+  [
+   "whoosh",
+   28.5,
+   1.3,
+   0.25
+  ],
+  [
+   "naik",
+   30.0,
+   2.2,
+   50,
+   62,
+   0.045
+  ],
+  [
+   "klik",
+   32.2,
+   74,
+   0.5,
+   0.14
+  ],
+  [
+   "whoosh",
+   34.4,
+   1.8,
+   0.35
+  ],
+  [
+   "dentum",
+   36.1,
+   0.4
+  ],
+  [
+   "klik",
+   38.1,
+   72,
+   0.2,
+   0.07
+  ],
+  [
+   "klik",
+   38.27,
+   81,
+   0.6200000000000001,
+   0.07
+  ],
+  [
+   "klik",
+   38.440000000000005,
+   76,
+   0.44,
+   0.07
+  ],
+  [
+   "klik",
+   38.61,
+   84,
+   0.26,
+   0.07
+  ],
+  [
+   "klik",
+   38.78,
+   79,
+   0.6799999999999999,
+   0.07
+  ],
+  [
+   "klik",
+   38.95,
+   72,
+   0.5,
+   0.07
+  ],
+  [
+   "klik",
+   39.120000000000005,
+   81,
+   0.32,
+   0.07
+  ],
+  [
+   "klik",
+   39.29,
+   76,
+   0.74,
+   0.07
+  ],
+  [
+   "klik",
+   39.46,
+   84,
+   0.56,
+   0.07
+  ],
+  [
+   "klik",
+   39.63,
+   79,
+   0.38,
+   0.07
+  ],
+  [
+   "klik",
+   39.800000000000004,
+   72,
+   0.2,
+   0.07
+  ],
+  [
+   "naik",
+   40.2,
+   2,
+   45,
+   57,
+   0.045
+  ],
+  [
+   "klik",
+   40.75,
+   69,
+   0.5,
+   0.12
+  ],
+  [
+   "whoosh",
+   43.4,
+   2,
+   0.25
+  ],
+  [
+   "whoosh",
+   47.3,
+   2.2,
+   0.4
+  ],
+  [
+   "dentum",
+   51.5,
+   0.4
+  ],
+  [
+   "whoosh",
+   55.8,
+   2.2,
+   0.4
+  ],
+  [
+   "whoosh",
+   59.4,
+   1.1,
+   0.35
+  ],
+  [
+   "naik",
+   60.3,
+   1.0,
+   57,
+   69,
+   0.045
+  ],
+  [
+   "klik",
+   61.3,
+   76,
+   0.5,
+   0.15
+  ],
+  [
+   "dentum",
+   62.7,
+   0.5
+  ],
+  [
+   "klik",
+   64.95,
+   72,
+   0.5,
+   0.14
+  ],
+  [
+   "whoosh",
+   68.0,
+   1.2,
+   0.35
+  ],
+  [
+   "klik",
+   69.2,
+   81,
+   0.2,
+   0.14
+  ],
+  [
+   "whoosh",
+   74.4,
+   1.0,
+   0.2
+  ]
+ ]
+}
