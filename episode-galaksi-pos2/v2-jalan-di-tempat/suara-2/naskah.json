@@ -1,0 +1,118 @@
+{
+ "nama": "galaksi-pos2-v2-suara2",
+ "narasi": "pos2-v2-narasi-sampel2.wav",
+ "durasi": 46.2,
+ "adegan": [
+  {
+   "mulai": 0,
+   "selesai": 4.44,
+   "teks": "Merasa tahun ini cuma jalan di tempat? Coba lihat dari galaksi."
+  },
+  {
+   "mulai": 4.94,
+   "selesai": 11.1,
+   "teks": "Dilihat dari Matahari, Bumi memang cuma berputar. Setahun sekali, kembali ke titik yang sama."
+  },
+  {
+   "mulai": 11.6,
+   "selesai": 20.78,
+   "teks": "Tapi Matahari juga berjalan mengelilingi galaksi, dan kamu ikut. Putaran itu terentang, sampai hampir jadi garis lurus."
+  },
+  {
+   "mulai": 21.28,
+   "selesai": 30.02,
+   "teks": "Selama kamu tidur delapan jam, kamu maju lebih dari enam juta kilometer. Dalam setahun, sekitar tujuh miliar."
+  },
+  {
+   "mulai": 31.02,
+   "selesai": 37.46,
+   "teks": "Kadang Bumi tertinggal di belakang Matahari. Kadang Bumi di depan. Tapi dua-duanya tetap maju."
+  },
+  {
+   "mulai": 38.46,
+   "selesai": 45.08,
+   "teks": "Jadi, tahun ini kamu tidak jalan di tempat. Tahun depan, kamu mau sampai di mana?"
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   4.24,
+   1.2,
+   0.5
+  ],
+  [
+   "klik",
+   10.55,
+   76,
+   0.3,
+   0.16
+  ],
+  [
+   "whoosh",
+   13.09,
+   1.2,
+   0.6
+  ],
+  [
+   "dentum",
+   13.84,
+   0.5
+  ],
+  [
+   "whoosh",
+   17.439999999999998,
+   1.9,
+   0.6
+  ],
+  [
+   "whoosh",
+   20.78,
+   1.1,
+   0.4
+  ],
+  [
+   "klik",
+   24.72,
+   81,
+   0.6,
+   0.16
+  ],
+  [
+   "whoosh",
+   26.79,
+   1.1,
+   0.5
+  ],
+  [
+   "dentum",
+   28.86,
+   0.5
+  ],
+  [
+   "klik",
+   32.62,
+   69,
+   0.3,
+   0.14
+  ],
+  [
+   "klik",
+   34.67,
+   76,
+   0.7,
+   0.14
+  ],
+  [
+   "whoosh",
+   37.86,
+   1.2,
+   0.5
+  ],
+  [
+   "dentum",
+   42.24,
+   0.4
+  ]
+ ]
+}

@@ -1,118 +1,117 @@
 {
- "nama": "pos2-v2-sampel",
- "narasi": "BELUM ADA",
- "sampel": true,
- "durasi": 41.4,
+ "nama": "galaksi-pos2-v2-final",
+ "narasi": "pos2-v2-narasi-brave.wav",
+ "durasi": 43.4,
  "adegan": [
   {
-   "mulai": 0.0,
-   "selesai": 4.26,
+   "mulai": 0,
+   "selesai": 4.12,
    "teks": "Merasa tahun ini cuma jalan di tempat? Coba lihat dari galaksi."
   },
   {
-   "mulai": 4.76,
-   "selesai": 11.0,
+   "mulai": 4.62,
+   "selesai": 10.34,
    "teks": "Dilihat dari Matahari, Bumi memang cuma berputar. Setahun sekali, kembali ke titik yang sama."
   },
   {
-   "mulai": 11.5,
-   "selesai": 19.28,
+   "mulai": 10.84,
+   "selesai": 19.34,
    "teks": "Tapi Matahari juga berjalan mengelilingi galaksi, dan kamu ikut. Putaran itu terentang, sampai hampir jadi garis lurus."
   },
   {
-   "mulai": 19.78,
-   "selesai": 27.03,
+   "mulai": 19.84,
+   "selesai": 27.94,
    "teks": "Selama kamu tidur delapan jam, kamu maju lebih dari enam juta kilometer. Dalam setahun, sekitar tujuh miliar."
   },
   {
-   "mulai": 27.53,
-   "selesai": 33.93,
+   "mulai": 28.94,
+   "selesai": 34.9,
    "teks": "Kadang Bumi tertinggal di belakang Matahari. Kadang Bumi di depan. Tapi dua-duanya tetap maju."
   },
   {
-   "mulai": 34.43,
-   "selesai": 40.08,
+   "mulai": 35.9,
+   "selesai": 42.28,
    "teks": "Jadi, tahun ini kamu tidak jalan di tempat. Tahun depan, kamu mau sampai di mana?"
   }
  ],
  "sfx": [
   [
    "whoosh",
-   13.1,
-   1.2,
-   0.6
-  ],
-  [
-   "dentum",
-   14.049999999999999,
-   0.5
-  ],
-  [
-   "whoosh",
-   4.06,
+   3.92,
    1.2,
    0.5
   ],
   [
    "klik",
-   10.68,
+   9.84,
    76,
    0.3,
    0.16
   ],
   [
    "whoosh",
-   16.52,
+   12.3,
+   1.2,
+   0.6
+  ],
+  [
+   "dentum",
+   13.04,
+   0.5
+  ],
+  [
+   "whoosh",
+   16.41,
    1.9,
    0.6
   ],
   [
    "whoosh",
-   19.28,
+   19.34,
    1.1,
    0.4
   ],
   [
    "klik",
-   23.13,
+   22.97,
    81,
    0.6,
    0.16
   ],
   [
    "whoosh",
-   24.49,
+   24.94,
    1.1,
    0.5
   ],
   [
    "dentum",
-   26.23,
+   26.93,
    0.5
   ],
   [
    "klik",
-   29.12,
+   30.31,
    69,
    0.3,
    0.14
   ],
   [
    "klik",
-   31.53,
+   32.38,
    76,
    0.7,
    0.14
   ],
   [
    "whoosh",
-   33.83,
+   35.3,
    1.2,
    0.5
   ],
   [
    "dentum",
-   37.63,
+   39.72,
    0.4
   ]
  ]
