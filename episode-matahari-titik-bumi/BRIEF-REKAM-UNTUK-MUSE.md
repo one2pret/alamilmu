@@ -1,6 +1,6 @@
-# Brief Rekam v2 untuk Muse: Titik Ini Bumi
+# Brief Rekam v2.1 untuk Muse: Titik Ini Bumi
 
-**Menggantikan v1. Jangan rekam teks v1.** Mulai rekam setelah pemilik menyetujui teks ini. Gambar tiap adegan ada di `NASKAH.md`.
+**Menggantikan v1. Jangan rekam teks v1.** Teks sama dengan v2; v2.1 hanya mengubah jeda. Mulai rekam setelah pemilik menyetujui teks ini. Gambar tiap adegan ada di `NASKAH.md`.
 
 ## Teks yang direkam (salin persis)
 
@@ -18,16 +18,23 @@
 - Suara Brave, setelan sama dengan Galaksi Pos 2. Narasi saja. WAV PCM 48 kHz mono + MP3.
 - Nada: santai dan tidak terburu-buru, seperti menunjukkan cara kerja ke teman. Kalimat tanya terdengar sebagai pertanyaan.
 - "FPS" dibaca "ef-pe-es".
-- Jeda memang panjang, untuk transisi gambar. Jangan dipotong:
-  - setelah adegan 1: 1,0 detik
-  - setelah adegan 2: 1,0 detik
-  - setelah adegan 3: 2,0 detik
-  - setelah adegan 4: 2,0 detik
-  - setelah adegan 5: 2,0 detik
-  - setelah adegan 6: 2,0 detik
-  - setelah adegan 7: 1,5 detik
-  - di adegan 2, setelah "Seratus sembilan.": 1,5 detik
-- Perkiraan panjang 61-69 detik. Jangan mempercepat suara.
+- Tempo **tidak rata**: jeda panjang hanya di bagian yang sulit dicerna. Jangan diratakan dan jangan dipotong.
+
+| Letak jeda | Detik | Alasan |
+|---|---|---|
+| setelah adegan 1 | 1,0 | penonton menebak |
+| adegan 2, setelah "Seratus sembilan." | 1,5 | Bumi berjajar |
+| setelah adegan 2 | 2,0 | **krusial:** beda lebar dan volume |
+| setelah adegan 3 | 1,5 | mudah, lapisan terlepas |
+| adegan 4, setelah "penyusun gambar." | 0,8 | **krusial:** arti piksel |
+| setelah adegan 4 | 3,0 | **krusial:** membaca rumus skala, lalu garis melengkung |
+| adegan 5, setelah "batas di antaranya." | 0,8 | **krusial:** titik acak menjadi pola |
+| setelah adegan 5 | 2,5 | **krusial:** tekstur prosedural |
+| setelah adegan 6 | 1,5 | mudah |
+| adegan 7, setelah "enam puluh FPS." | 0,7 | arti FPS |
+| setelah adegan 7 | 1,0 | mudah |
+
+- Perkiraan panjang 64-72 detik. Jangan mempercepat suara.
 
 ## Cek dan kirim ke folder ini
 

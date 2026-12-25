@@ -25,12 +25,12 @@ Teks narasi v2 ditulis Claude; menunggu persetujuan pemilik.
 | Setelah adegan | Gerak | Jeda narasi |
 |---|---|---|
 | 1 | Matahari bergerak pelan, kamera mendekat halus | 1,0 detik |
-| 2 | Barisan Bumi tumbuh dari kiri ke kanan selama jeda | 1,0 detik |
-| 3 | Lapisan Matahari terlepas satu per satu sampai tinggal titik Bumi | 2,0 detik |
-| 4 | Garis ukur melengkung menjadi lingkaran Matahari | 2,0 detik |
-| 5 | Pola abu-abu perlahan menghangat menjadi oranye | 2,0 detik |
-| 6 | Rumus melingkari tepi, lalu larut menjadi korona | 2,0 detik |
-| 7 | Pita film menyatu kembali menjadi Matahari utuh | 1,5 detik |
+| 2 | Barisan Bumi tumbuh dari kiri ke kanan selama jeda | 2,0 detik |
+| 3 | Lapisan Matahari terlepas satu per satu sampai tinggal titik Bumi | 1,5 detik |
+| 4 | Garis ukur melengkung menjadi lingkaran Matahari | 3,0 detik |
+| 5 | Pola abu-abu perlahan menghangat menjadi oranye | 2,5 detik |
+| 6 | Rumus melingkari tepi, lalu larut menjadi korona | 1,5 detik |
+| 7 | Pita film menyatu kembali menjadi Matahari utuh | 1,0 detik |
 
 ## Aturan supaya tenang
 
@@ -39,6 +39,10 @@ Teks narasi v2 ditulis Claude; menunggu persetujuan pemilik.
 - Rumus tampil utuh minimal 3 detik.
 - Selama transisi tidak ada teks baru; musik dan gambar yang bekerja.
 - Semua teks penting di atas y 1250, antara x 50 dan 1000.
+
+## Tempo (permintaan pemilik, 25 Des 2026)
+
+Yang rumit diperlambat, yang mudah tidak. Krusial: volume (2), piksel dan skala (4), tekstur prosedural (5). Di titik krusial gambar **berhenti bergerak** selama jeda, supaya penonton hanya membaca satu hal. Jeda lengkap ada di brief rekam.
 
 ## Cek angka
 
