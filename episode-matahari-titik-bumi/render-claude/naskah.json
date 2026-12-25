@@ -1,5 +1,5 @@
 {
- "nama": "titik-bumi-render-claude-v1",
+ "nama": "titik-bumi-render-claude-v2",
  "narasi": "../titik-bumi-narasi-sampel2.wav",
  "durasi": 75.6,
  "adegan": [
@@ -240,14 +240,14 @@
   ],
   [
    "klik",
-   40.75,
+   42.95,
    69,
    0.5,
    0.12
   ],
   [
    "whoosh",
-   43.4,
+   44.3,
    2,
    0.25
   ],
@@ -319,6 +319,20 @@
    74.4,
    1.0,
    0.2
+  ],
+  [
+   "klik",
+   42.1,
+   69,
+   0.35,
+   0.13
+  ],
+  [
+   "klik",
+   42.55,
+   72,
+   0.65,
+   0.13
   ]
  ]
 }

@@ -8,21 +8,33 @@ from PIL import Image,ImageDraw
 DUR=75.6;NF=int(round(DUR*60))
 lib=ctypes.CDLL('./mat.so');FP=ctypes.POINTER(ctypes.c_float)
 def matahari(**k):
-    d=dict(t=0,zoom=1,F1=-1.55,F2=-1.55,F3=-1.55,cor=1,rad=2,app=1,Fw=9,lim=1,bri=1,da=1);d.update(k)
+    d=dict(t=0,zoom=1,F1=-9,F2=-9,F3=-9,cor=1,rad=2,app=1,Fw=9,lim=1,bri=1,da=1);d.update(k)
     p=np.array(list(d.values()),np.float32);b=np.empty((H,W,3),np.uint8)
     lib.gambar(p.ctypes.data_as(FP),b.ctypes.data_as(ctypes.c_void_p));return b
 BG=matahari(cor=0,da=0)
-def sw(t,a,d,m=1.55):return -m+2*m*e((t-a)/d)
+def sw(t,a,d,m=1.55):return -9 if t<=a else 9 if t>=a+d else -m+2*m*e((t-a)/d)
+def hantu(f,t):      # Matahari redup sebagai konteks adegan 4 (ulasan Muse)
+    g=(.17*e((t-22.5)/1.6)+.11*e((t-29.2)/1.0))*(1-e((t-35.6)/1.2))
+    return cv2.add(f,cv2.convertScaleAbs(SUNG(),alpha=g)) if g>.002 else f
+@lru_cache(None)
+def SUNG():return matahari(t=21)
+def ts(t):           # permukaan berhenti saat F1/F2 dijelaskan, lalu menyusul
+    if t<41.7 or t>47.3:return t
+    if t<44.2:return 41.7
+    u=(t-44.2)/3.1;d=5.6;m=3.1   # Hermite: mulai diam, akhir kecepatan 1
+    return 41.7+d*(3*u*u-2*u**3)+m*(u**3-u*u)
+ZB=16.0
 def latar(t):
     if t<21.3:
         return matahari(t=t,F1=sw(t,18.2,1.1),F2=sw(t,19.15,1.1),F3=sw(t,20.1,1.1),cor=1-e((t-18.3)/1.1))
-    if t<35.8:return BG.copy()
+    if t<35.8:return hantu(BG.copy(),t)
     if t<58.1+1.4:
-        z=1+2.2*e((t-37.0)/1.7)*(1-e((t-43.4)/2.0))
+        z=math.exp((math.log(3.2)*e((t-37.0)/1.7)+math.log(ZB/3.2)*e((t-40.1)/1.6))*(1-e((t-44.3)/2.3)))
         app=1.02*e((t-38.0)/1.8) if t>38 else 0
-        rad=.17+1.15*e((t-40.2)/2.0)
-        return matahari(t=t,zoom=z,da=e((t-35.8)/.9),app=app,rad=rad if t<42.25 else 2,Fw=sw(t,47.3,2.2),
+        rad=.17+1.15*e((t-40.1)/1.6)
+        f=matahari(t=ts(t),zoom=z,da=e((t-35.8)/.9),app=app,rad=rad if t<41.7 else 2,Fw=sw(t,47.3,2.2),
             lim=e((t-52.9)/1.7),bri=.86+.14*e((t-51.5)/1.2),cor=e((t-55.8)/2.0))
+        return hantu(f,t) if t<37 else f
     if t<60.45 or t>68.05:
         f=matahari(t=t)
         b=e((t-(DUR-.9))/.9)
@@ -96,6 +108,43 @@ def penanda(fr,t,mk,pulse):
     if pulse:
         z=(t%1.2)/1.2;ell(fr,EX,EY,30+50*z,30+50*z,BLUE,4,mk*(1-z)*.9)
 SK='UKURAN SESUAI SKALA • JARAK TIDAK • WARNA ILUSTRASI'
+@lru_cache(None)
+def contoh_jarak():  # cari satu titik contoh yang dua benih terdekatnya benar-benar terlihat di permukaan
+    p=np.zeros(12,np.float32);p[0]=41.7;p[1]=ZB;a=[np.empty((H,W),np.float32) for _ in range(3)]
+    lib.peta(p.ctypes.data_as(FP),*[q.ctypes.data_as(FP) for q in a]);f1,f2,idd=a;px=R*ZB/34
+    y0,y1,x0,x1=480,1010,90,990;S={}
+    for i in np.unique(idd[y0:y1,x0:x1]):
+        m=np.where(idd==i,f1,9);k=int(m.argmin());y,x=divmod(k,W)
+        if m[y,x]<.24:S[float(i)]=(x,y)
+    best=None
+    for y in range(600,900,5):
+        for x in range(280,800,5):
+            i=float(idd[y,x])
+            if i not in S:continue
+            q=sorted((math.hypot(x-u,y-v),j) for j,(u,v) in S.items())
+            if len(q)<2 or q[0][1]!=i:continue
+            d1,d2=q[0][0],q[1][0]
+            er=abs(d1/px-f1[y,x])+abs(d2/px-f2[y,x])
+            A=S[i];B=S[q[1][1]];co=((A[0]-x)*(B[0]-x)+(A[1]-y)*(B[1]-y))/(d1*d2+1e-6)
+            if d1<.3*px or d2<d1*1.3 or co>0:continue
+            c=er+.0004*math.hypot(x-540,y-750)
+            if best is None or c<best[0]:best=(c,er,(x,y),A,B,d1/px,d2/px,float(f1[y,x]),float(f2[y,x]))
+    return best
+def jarak(fr,t):
+    a=win(t,41.7,44.0,.25)
+    if a<=0:return
+    _,_,C0,A,B,*_=contoh_jarak();o=fr.copy()
+    o[:]=(o*.55).astype(np.uint8)
+    for Q,col,st in((A,BLUE,42.0),(B,GOLD,42.45)):
+        k=e((t-st)/.4)
+        if k>0:
+            q=(C0[0]+(Q[0]-C0[0])*k,C0[1]+(Q[1]-C0[1])*k)
+            line(o,*C0,*q,(0,0,0),15);line(o,*C0,*q,col,8)
+        cv2.circle(o,Q,15,(0,0,0),-1,cv2.LINE_AA);cv2.circle(o,Q,11,col,-1,cv2.LINE_AA)
+    cv2.circle(o,C0,17,(0,0,0),-1,cv2.LINE_AA);cv2.circle(o,C0,12,WHITE,-1,cv2.LINE_AA)
+    for s,Q,col,st in(('F_{1}',A,BLUE,42.1),('F_{2}',B,GOLD,42.55)):
+        dx,dy=Q[0]-C0[0],Q[1]-C0[1];l=math.hypot(dx,dy);blit(o,rumus(s,40,col),Q[0]+dx/l*88,Q[1]+dy/l*70,e((t-st)/.3))
+    cv2.addWeighted(o,a,fr,1-a,0,fr)
 def bingkai(t):
     fr=latar(t)
     if fr is None:fr=BG.copy()
@@ -140,9 +189,10 @@ def bingkai(t):
     blit(fr,spr('BUMI: ± 9 PIKSEL',46,BLUE),CX,960,win(t,24.7,28.3))
     blit(fr,rumus('8,6 px × 109,2 ≈ 940 px',52),CX,960,win(t,29.3,34.2))
     # 5
+    jarak(fr,t)
     blit(fr,spr('LANGKAH 2 • POLA',38,BLUE,bg=200),CX,250,win(t,36.4,43.5))
     blit(fr,spr('LANGKAH 2 • TEKSTUR PROSEDURAL',38,BLUE,bg=200),CX,250,win(t,43.8,48.6))
-    blit(fr,rumus('pola = F_{2} − F_{1}',58),CX,1080,win(t,40.7,47.4))
+    blit(fr,rumus('pola = F_{2} − F_{1}',58),CX,1080,win(t,42.9,47.4))
     # 6
     blit(fr,spr('LANGKAH 3 • CAHAYA',38,BLUE),CX,236,win(t,49.8,56.2))
     if 51.4<t<58:
@@ -162,7 +212,7 @@ def bingkai(t):
     if t>69.0:penanda(fr,t,e((t-69.1)/.4),True)
     if t>DUR-.9:blit(fr,spr('TITIK INI BUMI',88,WHITE),CX,236,e((t-(DUR-.9))/.8))
     # keterangan bawah
-    I=[(-1,9.2,SK),(9.4,15.2,'TITIK BIRU HANYA MEWAKILI • SUMBER: NASA, UCAR'),(15.5,22.4,SK),(22.7,29.6,'BUMI SEDANG DIPERBESAR'),(29.9,36.8,SK),(37.2,40.4,'PERMUKAAN DIPERBESAR • ILUSTRASI'),(40.7,47.4,'F₁ DAN F₂: JARAK KE DUA TITIK TERDEKAT'),(49.9,51.3,'WARNA DAN PERMUKAAN ILUSTRASI'),(51.6,57.2,'μ = 1 DI TENGAH, 0 DI TEPI'),(57.6,68.6,'WARNA DAN PERMUKAAN ILUSTRASI'),(69.2,71.6,SK),(71.9,DUR-1.2,'SUMBER ANGKA: NASA, UCAR'),(DUR-.9,99,SK)]
+    I=[(-1,9.2,SK),(9.4,15.2,'TITIK BIRU HANYA MEWAKILI • SUMBER: NASA, UCAR'),(15.5,22.4,SK),(22.7,29.6,'BUMI SEDANG DIPERBESAR'),(29.9,36.8,SK),(37.2,41.5,'PERMUKAAN DIPERBESAR • ILUSTRASI'),(41.8,47.4,'F₁ = JARAK KE TITIK TERDEKAT • F₂ = KE TITIK KEDUA'),(49.9,51.3,'WARNA DAN PERMUKAAN ILUSTRASI'),(51.6,57.2,'μ = 1 DI TENGAH, 0 DI TEPI'),(57.6,68.6,'WARNA DAN PERMUKAAN ILUSTRASI'),(69.2,71.6,SK),(71.9,DUR-1.2,'SUMBER ANGKA: NASA, UCAR'),(DUR-.9,99,SK)]
     for a,b,s in I:
         w=win(t,a,b,.25)
         if w>0:
@@ -172,7 +222,7 @@ def bingkai(t):
 @lru_cache(None)
 def ket(s):
     from PIL import ImageFont
-    f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',25);w=f.getlength(s);im=Image.new('RGBA',(int(w)+70,49),(0,0,0,0));d=ImageDraw.Draw(im);d.rounded_rectangle([0,0,im.width-1,48],24,fill=(6,8,18,200));d.text((35,24),s,font=f,anchor='lm',fill=(225,230,240));return np.array(im)
+    f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',28);w=f.getlength(s);im=Image.new('RGBA',(int(w)+70,49),(0,0,0,0));d=ImageDraw.Draw(im);d.rounded_rectangle([0,0,im.width-1,48],24,fill=(6,8,18,200));d.text((35,24),s,font=f,anchor='lm',fill=(225,230,240));return np.array(im)
 if __name__=='__main__':
     if sys.argv[1]=='teks':
         for c in CH:print(round(c[0],2),c[2],int(P(44 if len(c[2])<32 else 40).getlength(c[2])))

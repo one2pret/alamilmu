@@ -34,3 +34,19 @@ for f in seg/*.mp4; do echo "file $f"; done > l.txt
 ffmpeg -f concat -safe 0 -i l.txt -i mix.wav -c:v libx264 -preset fast -crf 21.5 -maxrate 9M -bufsize 18M -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart hasil.mp4
 ```
 Huruf: Poppins dan DejaVu; lokasinya ditulis di `gerak.py`, sesuaikan kalau berbeda.
+
+---
+
+# v2 (25 Des 2026, sore): menanggapi `ULASAN-MUSE.md`
+
+`titik-bumi-render-claude-v2.mp4`. Kedua saran Muse diterima. **Tetap HOLD** sampai pemilik menyetujui.
+
+1. **Adegan 4 terlalu gelap:** Matahari redup sekarang ada di belakang kotak piksel dan garis ukur. Kecerahan (cara ukur Claude): detik 25 = 19,5, detik 28 = 19,3, detik 31 = 20,6, detik 34 = 20,5; ukuran Muse di v1 7,2-12,5. Detik 21-22 sengaja tetap gelap (6,2): hanya titik Bumi.
+2. **F₁/F₂ ambigu:** keterangan dibedakan, dan satu titik contoh disorot dengan dua garis (detik 42-44). Dua titik terdekatnya dihitung dari pola yang sama; jarak di layar selisih di bawah 8% dari nilai F₁ dan F₂ di kode.
+3. **Cacat v1 yang belum tercatat:** sudut hitam bertepi oranye di atas layar saat permukaan diperbesar (sekitar detik 38-45). Sudah hilang.
+
+Terukur: 75,60 detik, 1080x1920, 60 FPS, 40,0 MB, -15,5 LUFS, puncak -1,4 dBFS, geseran narasi 0,0 ms. Hitam/beku 13 kejadian, disengaja. Narasi tidak berubah; dua bunyi klik ditambah dan dua efek digeser.
+
+Sampul: `sampul/sampul.png`, ukuran Bumi 15,5 px terhadap Matahari 1.692 px (sesuai skala). Caption: `UNGGAH.md`.
+
+Belum dicek: pengucapan dan keseimbangan musik (pemilik).

@@ -4,8 +4,12 @@
 #include <stdint.h>
 #define W 1080
 #define H 1920
+#ifndef CX
 #define CX 540.f
+#endif
+#ifndef CY
 #define CY 800.f
+#endif
 #define R 470.f
 static inline float hf(int x,int y,int z){uint32_t h=(uint32_t)x*374761393u+(uint32_t)y*668265263u+(uint32_t)z*2147483647u;h=(h^(h>>13))*1274126177u;return ((h^(h>>16))&0xffffff)/16777215.f;}
 static float vn(float x,float y,float z){int X=floorf(x),Y=floorf(y),Z=floorf(z);float a=x-X,b=y-Y,c=z-Z;a=a*a*(3-2*a);b=b*b*(3-2*b);c=c*c*(3-2*c);
@@ -57,3 +61,7 @@ void gambar(const float*P,uint8_t*f){
   float nz=(hf(x,y,7)-.5f)*2.2f;
   for(int k=0;k<3;k++){float v=c[k]+nz;f[(y*W+x)*3+k]=v<0?0:v>255?255:v;}}
 }
+
+void peta(const float*P,float*f1o,float*f2o,float*ido){float t=P[0],R0=R*P[1],ang=t*.025f,ca=cosf(ang),sa=sinf(ang);
+ for(int y=0;y<H;y++)for(int x=0;x<W;x++){float px=(x+.5f-CX)/R0,py=(y+.5f-CY)/R0,q=px*px+py*py,pz=q<1?sqrtf(1-q):0;float X=px*ca+pz*sa,Z=-px*sa+pz*ca;
+  float wx=fbm(X*9,py*9,Z*9+t*.1f,3)-.5f,f1,id;float g=cell(X*34+wx*1.6f,py*34+wx*1.6f,Z*34-wx,t*1.1f,&f1,&id);int i=y*W+x;f1o[i]=f1;f2o[i]=f1+g;ido[i]=id;}}
