@@ -1,24 +1,24 @@
-# Naskah v2: Titik Ini Bumi (hasil dulu, lalu proses)
+# Naskah v3: Titik Ini Bumi (hasil dulu, lalu proses)
 
 Menggantikan v1. Permintaan pemilik, 25 Des 2026:
 - dibuka dengan video jadinya, dilanjutkan penjelasan rumus dan pembuatannya;
 - layar tidak terlalu ramai;
 - tempo lebih pelan supaya transisinya bisa dinikmati.
 
-Teks narasi v2 ditulis Claude; menunggu persetujuan pemilik.
+Narasi v3 (25 Des 2026, malam): nomor 1, 2, 3, dan 8 mengikuti koreksi pemilik; nomor 4-7 dibuat lebih santai. Gambar dan rumus tidak berubah. Jeda yang berlaku ada di brief rekam v3.
 
 **Bagian A, hasil jadi:** adegan 1-3. **Bagian B, proses:** adegan 4-8.
 
 | # | Narasi | Gambar | Rumus |
 |---|---|---|---|
-| 1 | Titik kecil ini Bumi. Menurutmu, lebar Matahari sama dengan berapa Bumi? | Titik Bumi di samping Matahari utuh yang terang (hero) | `? × Bumi = Matahari` |
-| 2 | Seratus sembilan. Kalau isinya, Matahari setara satu koma tiga juta Bumi. | Bumi berjajar, angka naik ke 109, lalu ±1,3 JUTA (VOLUME) | `109 × 109 × 109 ≈ 1,3 juta` |
-| 3 | Matahari di layar ini bukan foto. Begini cara membuatnya. | Matahari utuh tanpa teks lain | tidak ada |
-| 4 | Pertama, skala. Lebar Bumi di sini cuma sekitar sembilan piksel, yaitu titik-titik kecil penyusun gambar. Kalikan seratus sembilan, dan kita dapat lebar Matahari. | Titik Bumi diperbesar sampai kotak piksel kelihatan; garis ukur melebar | `8,6 px × 109,2 ≈ 940 px` |
-| 5 | Kedua, pola. Kode menyebar ribuan titik acak, lalu menggambar batas di antaranya. Istilahnya, tekstur prosedural: gambar yang dibuat dari rumus. | Titik acak muncul, batas sel tumbuh, bola terisi pola | `pola = F₂ − F₁` |
-| 6 | Ketiga, cahaya. Bagian tengah dibuat terang, tepinya lebih gelap. Matahari asli juga terlihat begitu. | Tepi menggelap, bola tampak bulat, korona menyala | `terang = 0,56 + 0,44 · μ^0,55` |
-| 7 | Terakhir, gerak. Satu detik butuh enam puluh gambar. Istilahnya, enam puluh FPS. Sepuluh detik saja sudah enam ratus gambar. | Matahari diam, lalu frame berjajar seperti pita film dan mulai bergerak | `10 detik × 60 FPS = 600 gambar` |
-| 8 | Sekarang, lihat lagi titik kecil tadi. Berikutnya, mau kita bandingkan dengan apa? | Kembali ke gambar pembuka, kartu sumber | tidak ada |
+| 1 | Titik kecil ini adalah Bumi. Menurutmu, lebar Matahari itu berapa kalinya Bumi? | Titik Bumi di samping Matahari utuh yang terang (hero) | `? × Bumi = Matahari` |
+| 2 | Jawabannya, seratus sembilan. Jadi kalau dihitung isinya, Matahari setara satu koma tiga juta Bumi. | Bumi berjajar, angka naik ke 109, lalu ±1,3 JUTA (VOLUME) | `109 × 109 × 109 ≈ 1,3 juta` |
+| 3 | Nah, Matahari di layar ini bukan foto. Kamu mau tahu cara buatnya? Begini caranya. | Matahari utuh tanpa teks lain | tidak ada |
+| 4 | Kita mulai dari ukurannya dulu. Di layar ini, lebar Bumi cuma sekitar sembilan piksel. Piksel itu titik-titik kecil yang menyusun gambar. Tinggal dikali seratus sembilan, ketemu deh lebar Mataharinya. | Titik Bumi diperbesar sampai kotak piksel kelihatan; garis ukur melebar | `8,6 px × 109,2 ≈ 940 px` |
+| 5 | Habis itu, permukaannya. Kita sebar ribuan titik acak pakai kode, terus kita tarik garis batas di antaranya. Ini namanya tekstur prosedural, gambar yang dibuat pakai rumus. | Titik acak muncul, batas sel tumbuh, bola terisi pola | `pola = F₂ − F₁` |
+| 6 | Tapi kalau cuma begitu, Mataharinya masih kelihatan datar. Makanya bagian tengah dibuat lebih terang, dan pinggirnya lebih gelap. Matahari yang asli juga kelihatan begitu. | Tepi menggelap, bola tampak bulat, korona menyala | `terang = 0,56 + 0,44 · μ^0,55` |
+| 7 | Terakhir, kita buat bergerak. Satu detik saja butuh enam puluh gambar. Orang menyebutnya enam puluh FPS. Kalau sepuluh detik, ya enam ratus gambar. | Matahari diam, lalu frame berjajar seperti pita film dan mulai bergerak | `10 detik × 60 FPS = 600 gambar` |
+| 8 | Sekarang, coba lihat lagi titik kecil yang tadi. Kita semua tinggal di situ. Kecil banget, ya? | Kembali ke gambar pembuka, kartu sumber | tidak ada |
 
 ## Transisi
 

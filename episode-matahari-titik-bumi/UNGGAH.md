@@ -1,6 +1,8 @@
 # Unggah: Titik Ini Bumi
 
-Video: `titik-bumi-render-claude-v2.mp4` (75,6 dtk). Sampul: `sampul/sampul.png`.
+> **Jangan unggah v2.** Narasi direvisi pemilik; tunggu render v3.
+
+Video (akan diganti v3): `titik-bumi-render-claude-v2.mp4` (75,6 dtk). Sampul: `sampul/sampul.png`.
 Usulan tayang: Kamis 7 Jan 2027, ±18.30 WIB. Status: **HOLD**, menunggu persetujuan pemilik. Label konten AI: ON.
 
 ```
