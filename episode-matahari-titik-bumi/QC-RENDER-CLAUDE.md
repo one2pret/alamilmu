@@ -63,3 +63,13 @@ Belum dicek: pengucapan dan keseimbangan musik (pemilik).
 - Titik contoh F1/F2 dipilih ulang; selisih jarak di layar terhadap nilai kode sekitar 1-2%.
 
 Teaser: 10,00 detik, 12,0 MB, -15,5 LUFS. Hitungan berhenti di 46 supaya jawaban tidak bocor. Kode `render-claude/teaser.py` (butuh `film.py`; rakit suara dari `teaser/naskah.json` dengan potongan narasi v3 detik 0-5,9 sebagai `narasi.wav`).
+
+---
+
+# v4 (26 Des 2026): lanjutan teaser
+
+- Pembuka A (pilihan pemilik) disambung ke narasi v3; volume pembuka diturunkan 0,9 dB supaya sama.
+- Kamera mulai dari Bumi lalu mundur; label "BAGIAN 2, JAWABANNYA"; hitungan berhenti sejenak di 46 seperti teaser, lalu lanjut ke 109.
+- Penutup: kamera kembali ke Bumi dan menyambung ke awal.
+- Terukur: 91,40 detik, 5.484 frame, 42,6 MB, -15,5 LUFS, puncak -1,5 dBFS. Hitam/beku 17 kejadian, jeda baca yang disengaja.
+- Hanya detik 0-14,5 dan 82,5-91,4 yang dirender ulang; sisanya potongan v3.
