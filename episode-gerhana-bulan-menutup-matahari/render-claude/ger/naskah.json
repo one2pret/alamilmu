@@ -1,0 +1,267 @@
+{
+ "nama": "gerhana-render-claude-v1",
+ "narasi": "../../gerhana-narasi-sampel2.wav",
+ "durasi": 63.8,
+ "adegan": [
+  {
+   "mulai": 0,
+   "selesai": 5.36,
+   "teks": "Pernah mikir nggak, kok Bulan yang sekecil itu bisa menutup Matahari pas gerhana?"
+  },
+  {
+   "mulai": 6.36,
+   "selesai": 10.72,
+   "teks": "Padahal lebar Matahari itu kira-kira empat ratus kalinya Bulan."
+  },
+  {
+   "mulai": 11.92,
+   "selesai": 22.72,
+   "teks": "Ternyata karena Matahari jauh banget. Hampir empat ratus kali lebih jauh daripada Bulan. Makanya kalau dilihat dari Bumi, besarnya kelihatan hampir sama."
+  },
+  {
+   "mulai": 24.22,
+   "selesai": 32.26,
+   "teks": "Coba deh, angkat jempolmu ke arah gedung yang jauh. Ketutup, kan? Kurang lebih begitu cara Bulan menutup Matahari."
+  },
+  {
+   "mulai": 33.26,
+   "selesai": 44.06,
+   "teks": "Tapi jarak Bulan ke Bumi berubah-ubah. Waktu lagi dekat, Matahari bisa ketutup semua. Waktu lagi jauh, pinggirnya masih kelihatan, jadi cincin api."
+  },
+  {
+   "mulai": 45.56,
+   "selesai": 55.56,
+   "teks": "Nah, tiap tahun Bulan menjauh hampir empat sentimeter. Sedikit banget, memang. Tapi ratusan juta tahun lagi, gerhana total bakal nggak ada."
+  },
+  {
+   "mulai": 56.56,
+   "selesai": 62.5,
+   "teks": "Untung kita hidupnya sekarang. Kamu pernah lihat gerhana? Waktu itu lagi di mana?"
+  }
+ ],
+ "sfx": [
+  [
+   "dentum",
+   0,
+   0.4
+  ],
+  [
+   "klik",
+   0.75,
+   76,
+   0.5,
+   0.14
+  ],
+  [
+   "naik",
+   2.6,
+   1.75,
+   45,
+   69,
+   0.06
+  ],
+  [
+   "dentum",
+   4.42,
+   1.0
+  ],
+  [
+   "klik",
+   4.42,
+   88,
+   0.5,
+   0.2
+  ],
+  [
+   "whoosh",
+   6.0,
+   1.8,
+   0.5
+  ],
+  [
+   "naik",
+   8.2,
+   1.5,
+   50,
+   69,
+   0.05
+  ],
+  [
+   "dentum",
+   9.72,
+   0.55
+  ],
+  [
+   "whoosh",
+   10.6,
+   1.3,
+   0.5
+  ],
+  [
+   "whoosh",
+   12.4,
+   5.0,
+   0.45
+  ],
+  [
+   "klik",
+   17.4,
+   76,
+   0.6,
+   0.16
+  ],
+  [
+   "klik",
+   20.4,
+   72,
+   0.4,
+   0.13
+  ],
+  [
+   "klik",
+   21.05,
+   79,
+   0.6,
+   0.15
+  ],
+  [
+   "whoosh",
+   23.6,
+   0.9,
+   0.25
+  ],
+  [
+   "whoosh",
+   25.3,
+   1.7,
+   0.35
+  ],
+  [
+   "klik",
+   27.55,
+   81,
+   0.5,
+   0.18
+  ],
+  [
+   "dentum",
+   27.55,
+   0.35
+  ],
+  [
+   "whoosh",
+   28.9,
+   2.8,
+   0.3
+  ],
+  [
+   "naik",
+   36.2,
+   1.75,
+   45,
+   69,
+   0.05
+  ],
+  [
+   "dentum",
+   38.0,
+   1.0
+  ],
+  [
+   "klik",
+   38.0,
+   88,
+   0.5,
+   0.18
+  ],
+  [
+   "whoosh",
+   39.8,
+   1.6,
+   0.35
+  ],
+  [
+   "dentum",
+   42.7,
+   0.7
+  ],
+  [
+   "klik",
+   42.7,
+   84,
+   0.5,
+   0.15
+  ],
+  [
+   "whoosh",
+   45.3,
+   0.9,
+   0.3
+  ],
+  [
+   "naik",
+   47.4,
+   1.3,
+   60,
+   69,
+   0.045
+  ],
+  [
+   "klik",
+   48.7,
+   76,
+   0.6,
+   0.15
+  ],
+  [
+   "whoosh",
+   51.2,
+   1.2,
+   0.35
+  ],
+  [
+   "naik",
+   52.0,
+   3.2,
+   40,
+   52,
+   0.045
+  ],
+  [
+   "dentum",
+   54.75,
+   0.6
+  ],
+  [
+   "whoosh",
+   56.0,
+   0.9,
+   0.35
+  ],
+  [
+   "dentum",
+   56.55,
+   0.8
+  ],
+  [
+   "klik",
+   56.6,
+   84,
+   0.5,
+   0.14
+  ],
+  [
+   "klik",
+   59.0,
+   72,
+   0.4,
+   0.13
+  ],
+  [
+   "whoosh",
+   60.7,
+   2.6,
+   0.4
+  ]
+ ]
+}

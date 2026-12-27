@@ -1,0 +1,9 @@
+*.so
+*.npy
+seg/
+__pycache__/
+mix.wav
+bulan.png
+bumi.png
+aset.png
+cek.png

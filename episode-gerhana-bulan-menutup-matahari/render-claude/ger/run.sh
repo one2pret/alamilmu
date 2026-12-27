@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.."; mkdir -p ger/seg; seq 0 174 3827 | xargs -P2 -I{} sh -c 'n={}; e=$((n+174)); [ $e -gt 3828 ] && e=3828; o=ger/seg/$(printf %05d $n); python3 ger/film.py render $n $e $o.tmp.mp4 && mv $o.tmp.mp4 $o.mp4'; touch ger/selesai
