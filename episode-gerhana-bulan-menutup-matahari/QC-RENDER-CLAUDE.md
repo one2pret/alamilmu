@@ -15,3 +15,6 @@ python3 ../../panduan-render/kit/suara.py ger
 python3 ger/film.py cek 0 4.4 9 17 28 38 43 58
 bash ger/run.sh
 ```
+
+## Teaser (28 Des 2026)
+14,00 detik, 840 frame, 1080x1920, 60 FPS, -15,5 LUFS. Narasi: dua kalimat pertama rekaman yang sama. Kode: `render-claude/tez/` (render 120 frame per potong seperti `ger/run.sh`).

@@ -1,0 +1,94 @@
+{
+ "nama": "gerhana-teaser",
+ "narasi": "n.wav",
+ "durasi": 14.0,
+ "adegan": [
+  {
+   "mulai": 0,
+   "selesai": 5.36,
+   "teks": "Pernah mikir nggak, kok Bulan yang sekecil itu bisa menutup Matahari pas gerhana?"
+  },
+  {
+   "mulai": 6.36,
+   "selesai": 10.72,
+   "teks": "Padahal lebar Matahari itu kira-kira empat ratus kalinya Bulan."
+  }
+ ],
+ "sfx": [
+  [
+   "dentum",
+   0,
+   0.4
+  ],
+  [
+   "klik",
+   0.75,
+   76,
+   0.5,
+   0.14
+  ],
+  [
+   "naik",
+   2.6,
+   1.75,
+   45,
+   69,
+   0.06
+  ],
+  [
+   "dentum",
+   4.42,
+   1.0
+  ],
+  [
+   "klik",
+   4.42,
+   88,
+   0.5,
+   0.2
+  ],
+  [
+   "whoosh",
+   6.0,
+   1.8,
+   0.5
+  ],
+  [
+   "naik",
+   8.2,
+   1.5,
+   50,
+   69,
+   0.05
+  ],
+  [
+   "dentum",
+   9.72,
+   0.55
+  ],
+  [
+   "whoosh",
+   10.7,
+   1.0,
+   0.45
+  ],
+  [
+   "dentum",
+   11.6,
+   0.9
+  ],
+  [
+   "klik",
+   11.2,
+   79,
+   0.5,
+   0.15
+  ],
+  [
+   "whoosh",
+   12.9,
+   1.1,
+   0.3
+  ]
+ ]
+}

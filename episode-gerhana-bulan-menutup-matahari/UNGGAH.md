@@ -1,16 +1,31 @@
 # Unggah: Bulan Kecil Menutup Matahari
 
-Video: `gerhana-render-claude-v1.mp4` (63,8 dtk). Sampul: `sampul/sampul.png`. Label konten AI: ON.
-Status: pemilik menyetujui push (27 Des 2026). Tanggal tayang belum ditentukan.
+Label konten AI: ON di kedua unggahan.
+
+## 1. Teaser: sudah tayang, 28 Des 2026 pagi
+Video `teaser/gerhana-teaser.mp4` (14 dtk). Sampul `teaser/sampul-gerhana-teaser.png`.
 
 ```
-Pernah lihat gerhana matahari? Waktu itu lagi di mana? 🌑☀️
+Matahari itu kira-kira 400 kali lebih lebar dari Bulan. Terus kok bisa ketutup pas gerhana? 🤔
 
-Kalau dipikir-pikir aneh juga ya, Bulan sekecil itu kok bisa nutup Matahari. Cara gampang buat paham: pakai jempolmu sendiri. Contohnya ada di video.
+Tebak dulu di komentar, ngawur juga nggak apa-apa 😄 Jawabannya nanti jam 18.30.
 
-Cerita dong di komentar, siapa tahu ada yang dulu nontonnya di kota yang sama 😄
+Jangan lihat Matahari langsung tanpa kacamata gerhana, ya.
 
-Oh iya, jempolnya arahkan ke gedung, jangan ke Matahari. Dan jangan pernah lihat Matahari langsung tanpa kacamata gerhana.
+Sumber: NASA. Gambarnya ilustrasi.
+
+#AlamDanIlmu #GerhanaMatahari #Matahari #Bulan #BelajarSains
+```
+
+## 2. Video penuh: 28 Des 2026, 18.30 (dijanjikan di teaser)
+Video `gerhana-render-claude-v1.mp4` (63,8 dtk). Sampul `sampul/sampul.png`.
+
+```
+Tadi pagi saya tanya, kok Bulan yang sekecil itu bisa nutup Matahari? Nah, ini jawabannya 🌑☀️
+
+Bisa dicoba sendiri pakai jempol, contohnya ada di video. Arahkan ke gedung ya, jangan ke Matahari. Lihat Matahari langsung tanpa kacamata gerhana itu bahaya.
+
+Tebakanmu tadi pagi bener nggak? Terus, kamu pernah lihat gerhana di mana?
 
 Sumber: NASA. Gambarnya ilustrasi, jaraknya tidak sesuai skala.
 
