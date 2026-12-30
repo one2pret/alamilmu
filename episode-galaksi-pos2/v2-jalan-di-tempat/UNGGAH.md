@@ -1,22 +1,18 @@
-# Unggah: "Jalan di Tempat"
+# Unggah: Jalan di Tempat
 
-Usulan tayang: Kamis 31 Desember 2026, ±18.30 WIB. Sampul: `sampul.png`. Label konten AI: ON.
+Rencana tayang 30 Desember 2026 pukul 18.30. Suara B (sampel 2) dipilih pemilik. Label konten AI: ON.
+Video `jalan-di-tempat-1080p.mp4` (46,2 dtk, musik piano pelan tanpa dentuman). Sampul `sampul.png`.
 
 ```
-Merasa tahun ini cuma jalan di tempat? 🌍
+Tahun ini kamu tim mana: jalan di tempat, atau banyak yang berubah? 🌍
 
-Dilihat dari Matahari, Bumi memang kembali ke titik yang sama setiap tahun. Tapi Matahari juga bergerak mengelilingi galaksi, dan kita ikut terbawa.
+Kalau ngerasa nggak ke mana-mana, coba tonton ini dulu. Pas kamu tidur 8 jam aja, Bumi sudah bawa kamu lebih dari 6 juta km mengelilingi galaksi.
 
-Selama kamu tidur 8 jam: lebih dari 6 juta km.
-Selama setahun: sekitar 7 miliar km.
+Cerita dong, satu hal yang beda dari hidupmu dibanding Desember tahun lalu. Hal kecil juga boleh.
 
-Jadi malam ini kita ganti tahun sekitar 7 miliar km dari tempat ganti tahun kemarin.
+Sumber: NASA. Dihitung dari kecepatan Matahari sekitar 230 km/detik. Ukuran benda tidak berskala.
 
-Tahun depan, kamu mau sampai di mana? 👇
-
-Sumber: NASA. Dihitung dari kecepatan Matahari ±230 km/detik mengelilingi pusat galaksi. Ukuran benda tidak berskala.
-
-#AlamDanIlmu #TahunBaru #BimaSakti #Astronomi #Sains30Detik
+#AlamDanIlmu #AkhirTahun #BimaSakti #Astronomi #BelajarSains
 ```
 
-Komentar tersemat: "Hitung umurmu × 7 miliar km. Sudah sejauh apa perjalananmu?"
+Komentar tersemat (diisi cerita asli pemilik): "Saya mulai ya. Tahun ini saya [isi ceritamu]. Kalau kamu, tim mana?"
