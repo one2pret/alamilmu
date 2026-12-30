@@ -2,6 +2,7 @@
 
 Tujuan: Muse bisa membuat video Simulasi Bersih dengan mutu setara solstis, heliosfer, dan galaksi Pos 1.
 **Lanjutan:** `KEMAMPUAN.md` berisi katalog infografis, efek, dan pelajaran tiap episode.
+**Sebelum produksi:** `BRIEF.md` berisi kerangka brief episode, termasuk aturan Mancing yang wajib.
 
 Isi paket: panduan ini, `PROMPT-MUSE.md` (siap tempel), dan `kit/` (kode yang bisa dijalankan).
 
