@@ -1,0 +1,13 @@
+*.so
+*.npy
+seg/
+__pycache__/
+mix-*.wav
+*.mp4
+ger/*.png
+bm/*.png
+bm/*.jpg
+bm/l.txt
+bh/*.png
+bh/sampul-cek.jpg
+bh/l.txt
