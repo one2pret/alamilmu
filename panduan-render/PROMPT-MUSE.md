@@ -98,3 +98,17 @@ Lalu buat sampul untuk episode-[NAMA]:
 Jangan mengubah huruf, warna, atau batas di kit/sampul.py.
 Kalau standarnya terasa kurang cocok, tulis usulannya, jangan langsung diganti.
 ```
+
+## 8. Prompt menulis brief episode
+
+```
+Baca panduan-render/BRIEF.md sampai selesai.
+Lalu tulis episode-[NAMA]/BRIEF-UNTUK-CLAUDE.md memakai kerangkanya.
+
+Wajib ada baris Mancing: konflik pengalaman yang dipancing, kubu A, kubu B,
+dan pertanyaan penutup yang mengundang cerita, bukan marah.
+Yang diperdebatkan pengalaman dan pilihan penonton, bukan fakta sains.
+Minimal satu usulan sampul bertanya; jawabannya jadi payoff video.
+Semua angka dibaca langsung dari sumber. Yang belum pasti tulis sebagai belum pasti.
+Sebelum kirim, centang daftar cek di bagian 3 BRIEF.md.
+```
