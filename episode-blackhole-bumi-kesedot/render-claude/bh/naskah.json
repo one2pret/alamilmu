@@ -1,0 +1,194 @@
+{
+ "nama": "blackhole-film-foto-claude-v1",
+ "narasi": "../../blackhole-film-foto-narasi-sampel2.wav",
+ "durasi": 66.8,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 7.84,
+   "teks": "Yang kiri black hole gaya film. Yang kanan foto asli. Kamu lebih merinding lihat yang mana?"
+  },
+  {
+   "mulai": 8.84,
+   "selesai": 17.34,
+   "teks": "Versi film memang megah. Yang asli buram, tapi itu black hole sungguhan, lima puluh lima juta tahun cahaya dari sini."
+  },
+  {
+   "mulai": 18.34,
+   "selesai": 23.14,
+   "teks": "Lingkaran terangnya muncul karena cahaya di dekat black hole dibelokkan gravitasi."
+  },
+  {
+   "mulai": 24.34,
+   "selesai": 39.06,
+   "teks": "Nah, di film Interstellar, ada yang sengaja nggak ditampilkan. Gas yang bergerak ke arah kita harusnya kelihatan lebih terang. Coba lihat foto aslinya. Bagian bawahnya lebih terang, kan?"
+  },
+  {
+   "mulai": 40.26,
+   "selesai": 56.74,
+   "teks": "Terus kenapa buram? Dari Bumi kelihatannya kecil banget, kayak lihat donat di Bulan. Delapan teleskop radio harus kerja bareng buat memotretnya. Warna oranyenya tambahan, soalnya gelombang radio nggak kelihatan mata."
+  },
+  {
+   "mulai": 57.94,
+   "selesai": 65.22,
+   "teks": "Fotonya keluar April dua ribu sembilan belas. Waktu pertama lihat, kamu kecewa atau merinding?"
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   5.15,
+   2.6,
+   0.35
+  ],
+  [
+   "whoosh",
+   8.4,
+   0.9,
+   0.5
+  ],
+  [
+   "mekar",
+   9.0,
+   0.9
+  ],
+  [
+   "whoosh",
+   11.15,
+   1.0,
+   0.5
+  ],
+  [
+   "klik",
+   14.7,
+   76,
+   0.5,
+   0.5
+  ],
+  [
+   "whoosh",
+   18.0,
+   3.5,
+   0.4
+  ],
+  [
+   "klik",
+   20.1,
+   72,
+   0.5,
+   0.4
+  ],
+  [
+   "mekar",
+   29.5,
+   1.1
+  ],
+  [
+   "klik",
+   30.0,
+   79,
+   0.3,
+   0.45
+  ],
+  [
+   "whoosh",
+   33.8,
+   1.0,
+   0.5
+  ],
+  [
+   "klik",
+   36.95,
+   76,
+   0.5,
+   0.5
+  ],
+  [
+   "whoosh",
+   42.3,
+   2.4,
+   0.5
+  ],
+  [
+   "klik",
+   45.35,
+   81,
+   0.7,
+   0.6
+  ],
+  [
+   "klik",
+   47.95,
+   69,
+   0.6,
+   0.4
+  ],
+  [
+   "klik",
+   48.12,
+   71,
+   0.3,
+   0.4
+  ],
+  [
+   "klik",
+   48.29,
+   74,
+   0.4,
+   0.4
+  ],
+  [
+   "klik",
+   48.46,
+   76,
+   0.4,
+   0.4
+  ],
+  [
+   "klik",
+   48.63,
+   79,
+   0.7,
+   0.4
+  ],
+  [
+   "klik",
+   48.8,
+   81,
+   0.5,
+   0.4
+  ],
+  [
+   "whoosh",
+   52.7,
+   1.2,
+   0.4
+  ],
+  [
+   "whoosh",
+   55.0,
+   1.2,
+   0.4
+  ],
+  [
+   "whoosh",
+   57.6,
+   1.1,
+   0.5
+  ],
+  [
+   "klik",
+   59.1,
+   76,
+   0.5,
+   0.5
+  ],
+  [
+   "klik",
+   63.2,
+   79,
+   0.5,
+   0.45
+  ]
+ ]
+}

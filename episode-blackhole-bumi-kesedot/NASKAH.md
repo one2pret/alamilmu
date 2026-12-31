@@ -13,7 +13,7 @@
 | 5 | 42-51 | Tapi sekitar delapan menit kemudian, siang langsung jadi gelap. Habis itu Bumi pelan-pelan membeku. | 8 MENIT KEMUDIAN, lalu BUMI MEMBEKU |
 | 6 | 52-60 | Tenang, Matahari kita nggak bakal jadi black hole, kurang berat. Tadi kamu tim kesedot, atau tim aman? | TIM MANA TADI? |
 
-Sampul: **BUMI BAKAL KESEDOT?** Jangan membocorkan jawaban.
+Sampul: **BLACK HOLE BISA BIKIN BUMI KESEDOT GAK YA?** (judul dari pemilik). Jangan membocorkan jawaban.
 Komentar tersemat: "Apa lagi yang bikin kamu penasaran soal black hole?"
 
 ## Fakta
