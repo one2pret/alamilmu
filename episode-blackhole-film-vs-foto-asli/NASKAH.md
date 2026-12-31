@@ -11,7 +11,7 @@
 | 5 | 33-49 | Terus kenapa buram? Dari Bumi kelihatannya kecil banget, kayak lihat donat di Bulan. Delapan teleskop radio harus kerja bareng buat memotretnya. Warna oranyenya tambahan, soalnya gelombang radio nggak kelihatan mata. | KAYAK DONAT DI BULAN, 8 TELESKOP JADI SATU, WARNANYA TAMBAHAN |
 | 6 | 49-58 | Fotonya keluar April dua ribu sembilan belas. Waktu pertama lihat, kamu kecewa atau merinding? | KECEWA ATAU MERINDING? |
 
-Sampul: **FILM ATAU ASLI?** dengan gambar adegan 1.
+Sampul: **BLACK HOLE MANA YANG ASLI? KIRI ATAU KANAN?** dengan gambar adegan 1 (dipilih pemilik 31 Des 2026).
 
 ## Aturan gambar
 
