@@ -30,7 +30,7 @@ Kabar tabrakan Andromeda sudah lama beredar di video dan artikel populer, jadi b
 
 ## Hook (orisinal)
 
-- A: "Galaksi kita dijadwalkan ditabrak Andromeda. Tapi jadwalnya baru saja berubah."
+- A: "Galaksi kita dijadwalkan ditabrak Andromeda. Tapi hitungan terbarunya bilang: belum tentu."
 - B: "Dulu kamu dengar Andromeda bakal nabrak kita. Kamu panik, atau santai?"
 - C: (tanpa narasi 1 detik) Andromeda raksasa mendekat, teks "4,5 miliar tahun lagi" dicoret jadi "50:50".
 
@@ -40,7 +40,7 @@ Rekomendasi A: paling sensasional tapi tetap jujur, dan kubu langsung masuk di d
 
 | Waktu | Visual | Narasi | Teks layar |
 |---|---|---|---|
-| 0–3 | Andromeda mendekat memenuhi frame, terang | Galaksi kita dijadwalkan ditabrak Andromeda. Tapi jadwalnya baru saja berubah. | KIAMAT GALAKSI? |
+| 0–3 | Andromeda mendekat memenuhi frame, terang | Galaksi kita dijadwalkan ditabrak Andromeda. Tapi hitungan terbarunya bilang: belum tentu. | KIAMAT GALAKSI? |
 | 3–10 | Dua label kubu muncul bergantian | Ada yang dengar kabar ini lalu panik. Ada yang santai, toh masih miliaran tahun lagi. Kamu yang mana? | Tim panik / Tim santai |
 | 10–22 | Banyak garis lintasan simulasi: separuh bertemu, separuh saling lewat | Tahun 2025, astronom menghitung ulang dengan data Hubble dan Gaia, seratus ribu simulasi. Hasilnya, peluang tabrakan dalam sepuluh miliar tahun cuma sekitar lima puluh banding lima puluh. | DATA: ±50% dalam 10 miliar tahun · Sawala dkk. 2025 |
 | 22–30 | Awan Magellan Besar menarik Bima Sakti sedikit keluar jalur | Salah satu penyebabnya Awan Magellan Besar, galaksi kecil tetangga kita, yang menarik Bima Sakti sedikit keluar jalur. | SIMULASI • TIDAK BERSKALA |
