@@ -3,19 +3,17 @@
 HOLD sampai pemilik menonton dan mendengar. Sampul `sampul/sampul.png`. Label konten AI: ON.
 
 ```
-Matahari lagi dekat nih. Mau coba buka baju biar gosong? 😄
+Pantesan Bandung lagi terik, Matahari lagi dekat nih. Mau coba buka baju biar gosong? 😄
 
-Tenang, nggak bakal gosong dalam hitungan detik. Bumi memang lagi di titik paling dekat dengan Matahari tahun ini, puncaknya Minggu 3 Januari sekitar jam 09.33 WIB. Tapi bedanya sama bulan Juli cuma sekitar 3%.
+Tenang, bukan jaraknya yang bikin panas. Bedanya sama bulan Juli cuma sekitar 3%. Kata BMKG, Bandung panas karena hujan dan awannya lagi berkurang.
 
-Yang bahaya itu kelamaan jemuran siang-siang, mau Mataharinya lagi dekat atau jauh.
-
-Di tempatmu hari ini panas, atau malah hujan terus?
+Titik paling dekatnya Minggu, 3 Januari, jam 09.33 WIB. Pas jam itu, kotamu panas atau malah hujan?
 
 Kosakata hari ini: perihelion = titik terdekat Bumi ke Matahari, aphelion = titik terjauhnya.
 
-Ilustrasi, tidak berskala. Sumber: NASA, US Naval Observatory.
+Ilustrasi, tidak berskala. Sumber: BMKG, NASA, US Naval Observatory.
 
-#AlamDanIlmu #Matahari #Perihelion #Astronomi #BelajarSains
+#AlamDanIlmu #Matahari #Perihelion #Bandung #BelajarSains
 ```
 
-Komentar tersemat (sesuaikan dengan cuaca asli): "Di sini malah hujan, jemuran aja belum kering 😅 Di tempatmu gimana?"
+Komentar tersemat: "Di Bandung lagi terik banget. Kotamu gimana, sama atau malah hujan?"
