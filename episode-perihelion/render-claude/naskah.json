@@ -1,0 +1,229 @@
+{
+ "narasi": "n.wav",
+ "adegan": [
+  {
+   "mulai": 0,
+   "selesai": 8.32,
+   "teks": "Pantesan Bandung lagi terik banget, Matahari lagi dekat-dekatnya sama Bumi. Kalau buka baju di luar, bisa gosong dalam beberapa detik nggak?"
+  },
+  {
+   "mulai": 9.32,
+   "selesai": 20.16,
+   "teks": "Nggak, tenang. Jaraknya masih seratus empat puluh tujuh juta kilometer. Bulan Juli nanti, waktu Bumi paling jauh, bedanya cuma sekitar tiga persen."
+  },
+  {
+   "mulai": 20.76,
+   "selesai": 24.72,
+   "teks": "Di Eropa aja sekarang musim dingin, padahal Mataharinya sama."
+  },
+  {
+   "mulai": 25.32,
+   "selesai": 33.92,
+   "teks": "Terus kenapa Bandung panas? Kata beemkage, hujannya lagi berkurang dan awannya sedikit. Jadi sinar Matahari langsung kena kita."
+  },
+  {
+   "mulai": 34.52,
+   "selesai": 40.4,
+   "teks": "Bumi juga miring. Bulan-bulan ini, bagian selatan lagi condong ke Matahari, termasuk Bandung."
+  },
+  {
+   "mulai": 41.0,
+   "selesai": 47.04,
+   "teks": "Makanya jangan kelamaan jemuran siang-siang. Kulit tetap bisa gosong, tapi jangan salahin jaraknya."
+  },
+  {
+   "mulai": 48.04,
+   "selesai": 57.82,
+   "teks": "Oh iya, titik paling dekatnya hari Minggu, tiga Januari, sekitar jam setengah sepuluh pagi weibe. Pas jam itu, kotamu panas atau malah hujan?"
+  }
+ ],
+ "durasi": 62.8,
+ "sfx": [
+  [
+   "whoosh",
+   4.8,
+   0.6,
+   0.8
+  ],
+  [
+   "klik",
+   6.42,
+   76,
+   0.4,
+   0.8
+  ],
+  [
+   "klik",
+   7.1,
+   76,
+   0.5,
+   0.8
+  ],
+  [
+   "klik",
+   7.78,
+   76,
+   0.6,
+   0.8
+  ],
+  [
+   "mekar",
+   9.37,
+   1
+  ],
+  [
+   "whoosh",
+   11.1,
+   0.7,
+   0.8
+  ],
+  [
+   "klik",
+   11.8,
+   79,
+   0.3,
+   0.7
+  ],
+  [
+   "whoosh",
+   15.3,
+   1.9,
+   0.5
+  ],
+  [
+   "klik",
+   17.0,
+   83,
+   0.7,
+   0.7
+  ],
+  [
+   "whoosh",
+   20.3,
+   0.7,
+   0.7
+  ],
+  [
+   "whoosh",
+   24.8,
+   0.7,
+   0.7
+  ],
+  [
+   "whoosh",
+   30.1,
+   1.4,
+   0.9
+  ],
+  [
+   "mekar",
+   31.8,
+   0.8
+  ],
+  [
+   "whoosh",
+   34.1,
+   0.6,
+   0.7
+  ],
+  [
+   "klik",
+   37.0,
+   76,
+   0.4,
+   0.5
+  ],
+  [
+   "klik",
+   37.9,
+   79,
+   0.6,
+   0.5
+  ],
+  [
+   "klik",
+   39.2,
+   83,
+   0.5,
+   0.7
+  ],
+  [
+   "whoosh",
+   40.5,
+   0.6,
+   0.7
+  ],
+  [
+   "whoosh",
+   47.3,
+   0.7,
+   0.7
+  ],
+  [
+   "klik",
+   49.65,
+   76,
+   0.5,
+   0.8
+  ],
+  [
+   "mekar",
+   51.7,
+   1
+  ],
+  [
+   "whoosh",
+   54.2,
+   0.6,
+   0.7
+  ],
+  [
+   "klik",
+   56.0,
+   76,
+   0.3,
+   0.7
+  ],
+  [
+   "klik",
+   57.2,
+   79,
+   0.7,
+   0.7
+  ],
+  [
+   "whoosh",
+   57.95,
+   0.6,
+   0.7
+  ],
+  [
+   "klik",
+   58.55,
+   72,
+   0.3,
+   0.9
+  ],
+  [
+   "klik",
+   59.099999999999994,
+   76,
+   0.43,
+   0.9
+  ],
+  [
+   "klik",
+   59.65,
+   79,
+   0.56,
+   0.9
+  ],
+  [
+   "klik",
+   60.199999999999996,
+   84,
+   0.69,
+   0.9
+  ]
+ ]
+}

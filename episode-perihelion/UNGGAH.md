@@ -1,19 +1,20 @@
 # Unggah: Matahari Lagi Dekat Nih
 
-HOLD sampai pemilik menonton dan mendengar. Sampul `sampul/sampul.png`. Label konten AI: ON.
+Video `perihelion-v1.mp4`, sampul `sampul/sampul.png`. Disetujui pemilik 2 Januari 2027. Rencana tayang hari ini 12.00 WIB. Label konten AI: ON.
 
 ```
-Pantesan Bandung lagi terik, Matahari lagi dekat nih. Mau coba buka baju biar gosong? 😄
+Katanya kotamu paling panas? Coba buktikan 🔥
 
-Tenang, bukan jaraknya yang bikin panas. Bedanya sama bulan Juli cuma sekitar 3%. Kata BMKG, Bandung panas karena hujan dan awannya lagi berkurang.
+Bandung lagi terik banget, pas Matahari lagi di titik terdekatnya dengan Bumi. Banyak yang langsung nyalahin Matahari. Padahal bukan itu penyebabnya 👀 Tonton sampai habis baru komen.
 
-Titik paling dekatnya Minggu, 3 Januari, jam 09.33 WIB. Pas jam itu, kotamu panas atau malah hujan?
+Bekasi, Surabaya, Semarang, atau kotamu? Tulis nama kota sama suhunya siang ini.
 
-Kosakata hari ini: perihelion = titik terdekat Bumi ke Matahari, aphelion = titik terjauhnya.
+📌 Puncaknya Minggu, 3 Januari, 09.33 WIB.
+Perihelion = titik terdekat Bumi ke Matahari. Aphelion = titik terjauhnya.
 
-Ilustrasi, tidak berskala. Sumber: BMKG, NASA, US Naval Observatory.
+Sumber: BMKG (penyebab panas Bandung, waktu perihelion), NASA (musim dan kemiringan Bumi), US Naval Observatory (jarak dan tanggal). Ilustrasi, tidak berskala.
 
-#AlamDanIlmu #Matahari #Perihelion #Bandung #BelajarSains
+#AlamDanIlmu #Matahari #Perihelion #CuacaPanas #BelajarSains
 ```
 
-Komentar tersemat: "Di Bandung lagi terik banget. Kotamu gimana, sama atau malah hujan?"
+Komentar tersemat: "Cek suhu di HP kamu sekarang, berapa derajat? Yang paling panas menang 🔥"
